@@ -1,0 +1,295 @@
+CRITICAL - 2026-03-06 05:17:51 --> Error: Call to undefined method App\Controllers\Home::getSubcategoriesTree()
+[Method: GET, Route: home]
+in APPPATH/Controllers/BaseController.php on line 302.
+ 1 APPPATH/Controllers/Home.php(40): App\Controllers\BaseController->loadMenu()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-06 06:25:06 --> mysqli_sql_exception: Illegal parameter data types int and row for operation '=' in /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/parent/public_html/app/Controllers/AuthorLogin/Blog.php(700): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->getSubcategories()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthorLogin\Blog))
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-06 06:25:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Illegal parameter data types int and row for operation '='
+[Method: GET, Route: author-login/get-subcategories]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = :category_id:
+AND `status` = :status:
+AND `parent_sub_id` = :parent_sub_id:', [...], false)
+ 2 APPPATH/Controllers/AuthorLogin/Blog.php(700): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->getSubcategories()
+ 4 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthorLogin\Blog))
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 06:25:06 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Illegal parameter data types int and row for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = (\'30\',\'31\')
+AND `status` = 1
+AND `parent_sub_id` = \'[\\"0\\"]\'')
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = (\'30\',\'31\')
+AND `status` = 1
+AND `parent_sub_id` = \'[\\"0\\"]\'')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = :category_id:
+AND `status` = :status:
+AND `parent_sub_id` = :parent_sub_id:', [...], false)
+ 4 APPPATH/Controllers/AuthorLogin/Blog.php(700): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->getSubcategories()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthorLogin\Blog))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 06:25:06 --> [Caused by] mysqli_sql_exception: Illegal parameter data types int and row for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = (\'30\',\'31\')
+AND `status` = 1
+AND `parent_sub_id` = \'[\\"0\\"]\'', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = (\'30\',\'31\')
+AND `status` = 1
+AND `parent_sub_id` = \'[\\"0\\"]\'')
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = (\'30\',\'31\')
+AND `status` = 1
+AND `parent_sub_id` = \'[\\"0\\"]\'')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = :category_id:
+AND `status` = :status:
+AND `parent_sub_id` = :parent_sub_id:', [...], false)
+ 5 APPPATH/Controllers/AuthorLogin/Blog.php(700): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->getSubcategories()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthorLogin\Blog))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-06 06:25:14 --> mysqli_sql_exception: Illegal parameter data types int and row for operation '=' in /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/parent/public_html/app/Controllers/AuthorLogin/Blog.php(700): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->getSubcategories()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthorLogin\Blog))
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-06 06:25:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Illegal parameter data types int and row for operation '='
+[Method: GET, Route: author-login/get-subcategories]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = :category_id:
+AND `status` = :status:
+AND `parent_sub_id` = :parent_sub_id:', [...], false)
+ 2 APPPATH/Controllers/AuthorLogin/Blog.php(700): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->getSubcategories()
+ 4 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthorLogin\Blog))
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 06:25:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Illegal parameter data types int and row for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = (\'29\',\'30\')
+AND `status` = 1
+AND `parent_sub_id` = \'[\\"0\\"]\'')
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = (\'29\',\'30\')
+AND `status` = 1
+AND `parent_sub_id` = \'[\\"0\\"]\'')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = :category_id:
+AND `status` = :status:
+AND `parent_sub_id` = :parent_sub_id:', [...], false)
+ 4 APPPATH/Controllers/AuthorLogin/Blog.php(700): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->getSubcategories()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthorLogin\Blog))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 06:25:14 --> [Caused by] mysqli_sql_exception: Illegal parameter data types int and row for operation '='
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = (\'29\',\'30\')
+AND `status` = 1
+AND `parent_sub_id` = \'[\\"0\\"]\'', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = (\'29\',\'30\')
+AND `status` = 1
+AND `parent_sub_id` = \'[\\"0\\"]\'')
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = (\'29\',\'30\')
+AND `status` = 1
+AND `parent_sub_id` = \'[\\"0\\"]\'')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `pp_subcategories`
+WHERE `category_id` = :category_id:
+AND `status` = :status:
+AND `parent_sub_id` = :parent_sub_id:', [...], false)
+ 5 APPPATH/Controllers/AuthorLogin/Blog.php(700): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->getSubcategories()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthorLogin\Blog))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-06 10:19:07 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'parent_purpose1', 3306, '', 0)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/parent/public_html/app/Controllers/BaseController.php(333): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/parent/public_html/app/Controllers/Home.php(15): App\Controllers\BaseController->loadFooterBlogs()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(903): App\Controllers\Home->__construct()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 /home/parent/public_html/app/Controllers/BaseController.php(333): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/parent/public_html/app/Controllers/Home.php(15): App\Controllers\BaseController->loadFooterBlogs()
+#5 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(903): App\Controllers\Home->__construct()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-06 10:19:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 467.
+ 1 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `pp_blogs`
+WHERE `is_books_recco` = :is_books_recco:
+AND `status` = :status:
+AND `approval_status` = :approval_status:
+ORDER BY `created_at` DESC
+ LIMIT 5', [...], false)
+ 3 APPPATH/Controllers/BaseController.php(333): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(15): App\Controllers\BaseController->loadFooterBlogs()
+ 5 SYSTEMPATH/CodeIgniter.php(903): App\Controllers\Home->__construct()
+ 6 SYSTEMPATH/CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 10:23:05 --> ErrorException: Undefined variable $category
+[Method: GET, Route: blog/test5]
+in APPPATH/Controllers/Blogs.php on line 851.
+ 1 APPPATH/Controllers/Blogs.php(851): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', '/home/parent/public_html/app/Controllers/Blogs.php', 851)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->blogContent('test5')
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 10:26:53 --> ErrorException: Undefined variable $category
+[Method: GET, Route: blog/test5]
+in APPPATH/Controllers/Blogs.php on line 851.
+ 1 APPPATH/Controllers/Blogs.php(851): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', '/home/parent/public_html/app/Controllers/Blogs.php', 851)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->blogContent('test5')
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 10:28:07 --> ErrorException: Undefined property: stdClass::$menu_id
+[Method: GET, Route: blog/test5]
+in APPPATH/Controllers/Blogs.php on line 852.
+ 1 APPPATH/Controllers/Blogs.php(852): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$menu_id', '/home/parent/public_html/app/Controllers/Blogs.php', 852)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->blogContent('test5')
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 11:57:30 --> ErrorException: Attempt to read property "name" on string
+[Method: GET, Route: author-login/blogs]
+in APPPATH/Views/author-login/blogs/all-blog.php on line 99.
+ 1 APPPATH/Views/author-login/blogs/all-blog.php(99): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "name" on string', '/home/parent/public_html/app/Views/author-login/blogs/all-blog.php', 99)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/author-login/blogs/all-blog.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('author-login/blogs/all-blog', [], true)
+ 5 APPPATH/Controllers/AuthorLogin/Blog.php(93): view('author-login/blogs/all-blog', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->blogs()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthorLogin\Blog))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 12:00:31 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: author-login/blogs]
+in APPPATH/Views/author-login/blogs/all-blog.php on line 103.
+ 1 SYSTEMPATH/View/View.php(224): include()
+ 2 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('author-login/blogs/all-blog', [], true)
+ 4 APPPATH/Controllers/AuthorLogin/Blog.php(93): view('author-login/blogs/all-blog', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->blogs()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthorLogin\Blog))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-06 22:32:49 --> ErrorException: Attempt to read property "slug" on null
+[Method: GET, Route: parenting-stage/pregnancy]
+in APPPATH/Views/frontend/blogs/category.php on line 133.
+ 1 APPPATH/Views/frontend/blogs/category.php(133): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "slug" on null', '/home/parent/public_html/app/Views/frontend/blogs/category.php', 133)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/category.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/category', [], true)
+ 5 APPPATH/Controllers/Blogs.php(151): view('frontend/blogs/category', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('parenting-stage', 'pregnancy')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,324 @@
+CRITICAL - 2026-01-13 02:34:13 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "$"
+[Method: GET, Route: frontend_dev.php/$]
+in SYSTEMPATH/Router/Router.php on line 741.
+ 1 SYSTEMPATH/Router/Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('frontend_dev.php/$')
+ 2 SYSTEMPATH/CodeIgniter.php(832): CodeIgniter\Router\Router->handle('frontend_dev.php/$')
+ 3 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-13 02:36:36 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "..;"
+[Method: GET, Route: ..;/env.dev.js]
+in SYSTEMPATH/Router/Router.php on line 741.
+ 1 SYSTEMPATH/Router/Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('..;/env.dev.js')
+ 2 SYSTEMPATH/CodeIgniter.php(832): CodeIgniter\Router\Router->handle('..;/env.dev.js')
+ 3 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-13 03:15:23 --> Error: Class "App\Controllers\PageNotFoundException" not found
+[Method: GET, Route: search-blog]
+in APPPATH/Controllers/Home.php on line 666.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->searchBlogs()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-13 03:24:48 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "..;"
+[Method: GET, Route: ..;/env.development.js]
+in SYSTEMPATH/Router/Router.php on line 741.
+ 1 SYSTEMPATH/Router/Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('..;/env.development.js')
+ 2 SYSTEMPATH/CodeIgniter.php(832): CodeIgniter\Router\Router->handle('..;/env.development.js')
+ 3 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-13 03:24:59 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "..;"
+[Method: GET, Route: ..;/env.production.js]
+in SYSTEMPATH/Router/Router.php on line 741.
+ 1 SYSTEMPATH/Router/Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('..;/env.production.js')
+ 2 SYSTEMPATH/CodeIgniter.php(832): CodeIgniter\Router\Router->handle('..;/env.production.js')
+ 3 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-01-13 04:06:45 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1900
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Pe...', '/home/parent/pu...', 1900)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1900): fsockopen('ssl://smtp.gmai...', 465, NULL, NULL, 5)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/TestEmail.php(31): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\TestEmail->index()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TestEmail))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-13 04:06:45 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-13 04:06:45 --> 
+ERROR - 2026-01-13 04:06:49 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1900
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Pe...', '/home/parent/pu...', 1900)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1900): fsockopen('ssl://smtp.gmai...', 465, NULL, NULL, 5)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/TestEmail.php(31): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\TestEmail->index()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TestEmail))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-13 04:06:49 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-13 04:06:49 --> 
+ERROR - 2026-01-13 04:07:03 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1900
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Pe...', '/home/parent/pu...', 1900)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1900): fsockopen('ssl://smtp.gmai...', 465, NULL, NULL, 5)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/TestEmail.php(31): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\TestEmail->index()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TestEmail))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-13 04:07:03 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-13 04:07:03 --> 
+ERROR - 2026-01-13 04:11:01 --> Email: sendWithSmtp throwed ErrorException: stream_socket_enable_crypto(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1920
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'stream_socket_e...', '/home/parent/pu...', 1920)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1920): stream_socket_enable_crypto(Resource id #148, true, 121)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/TestEmail.php(31): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\TestEmail->index()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TestEmail))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-13 04:11:01 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-13 04:11:01 --> 220-srv1213522.hstgr.cloud ESMTP Exim 4.99.1 #2 Tue, 13 Jan 2026 04:11:01 +0000 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+hello: 250-srv1213522.hstgr.cloud Hello parentwithpurpose.in [2a02:4780:12:60c0::1]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250-STARTTLS
+250 HELP
+
+starttls: 220 TLS go ahead
+
+ERROR - 2026-01-13 04:11:01 --> Language.invalidMessageFormat: $message: "The following SMTP error was encountered: {0}", $args: " ≥˘ÉEŒRs‚Õ¨Ù)aÅNªC¬221 srv1213522.hstgr.cloud closing connection
+" (urlencoded: "%17%03%03%00%13%B3%F9%83E%CERs%0F%E2%CD%AC%F4%29a%81N%BBC%C2221%20srv1213522.hstgr.cloud%20closing%20connection%0D%0A"), MessageFormatter Error: "Invalid UTF-8 data in string argument: '': U_INVALID_CHAR_FOUND" (10)
+ERROR - 2026-01-13 04:11:07 --> Email: sendWithSmtp throwed ErrorException: stream_socket_enable_crypto(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1920
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'stream_socket_e...', '/home/parent/pu...', 1920)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1920): stream_socket_enable_crypto(Resource id #148, true, 121)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/TestEmail.php(31): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\TestEmail->index()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TestEmail))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-13 04:11:07 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-13 04:11:07 --> 220-srv1213522.hstgr.cloud ESMTP Exim 4.99.1 #2 Tue, 13 Jan 2026 04:11:07 +0000 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+hello: 250-srv1213522.hstgr.cloud Hello parentwithpurpose.in [2a02:4780:12:60c0::1]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250-STARTTLS
+250 HELP
+
+starttls: 220 TLS go ahead
+
+ERROR - 2026-01-13 04:11:07 --> Language.invalidMessageFormat: $message: "The following SMTP error was encountered: {0}", $args: " à·…!®√Åô;g3…“QÉ/<Ö221 srv1213522.hstgr.cloud closing connection
+" (urlencoded: "%17%03%03%00%13%88%E1%C9%21%A8%C3%81%99%3Bg3%C9%D2%0BQ%83%2F%3C%85221%20srv1213522.hstgr.cloud%20closing%20connection%0D%0A"), MessageFormatter Error: "Invalid UTF-8 data in string argument: '': U_INVALID_CHAR_FOUND" (10)
+ERROR - 2026-01-13 04:11:33 --> Email: sendWithSmtp throwed ErrorException: stream_socket_enable_crypto(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1920
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'stream_socket_e...', '/home/parent/pu...', 1920)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1920): stream_socket_enable_crypto(Resource id #148, true, 121)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/TestEmail.php(31): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\TestEmail->index()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TestEmail))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-13 04:11:33 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-13 04:11:33 --> 220-srv1213522.hstgr.cloud ESMTP Exim 4.99.1 #2 Tue, 13 Jan 2026 04:11:33 +0000 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+hello: 250-srv1213522.hstgr.cloud Hello parentwithpurpose.in [2a02:4780:12:60c0::1]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250-STARTTLS
+250 HELP
+
+starttls: 220 TLS go ahead
+
+ERROR - 2026-01-13 04:11:33 --> Language.invalidMessageFormat: $message: "The following SMTP error was encountered: {0}", $args: " T∞§•ËáNÃHÎ(rx+î221 srv1213522.hstgr.cloud closing connection
+" (urlencoded: "%17%03%03%00%13T%B0%A4%A5%1A%E8%87%12%06N%CCH%EB%28%7Frx%2B%94221%20srv1213522.hstgr.cloud%20closing%20connection%0D%0A"), MessageFormatter Error: "Invalid UTF-8 data in string argument: '': U_INVALID_CHAR_FOUND" (10)
+ERROR - 2026-01-13 04:12:22 --> Email: sendWithSmtp throwed ErrorException: stream_socket_enable_crypto(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1920
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'stream_socket_e...', '/home/parent/pu...', 1920)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1920): stream_socket_enable_crypto(Resource id #148, true, 121)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/TestEmail.php(29): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\TestEmail->index()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TestEmail))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-13 04:12:22 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-13 04:12:22 --> 220-srv1213522.hstgr.cloud ESMTP Exim 4.99.1 #2 Tue, 13 Jan 2026 04:12:22 +0000 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+hello: 250-srv1213522.hstgr.cloud Hello parentwithpurpose.in [2a02:4780:12:60c0::1]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250-STARTTLS
+250 HELP
+
+starttls: 220 TLS go ahead
+
+ERROR - 2026-01-13 04:12:22 --> Language.invalidMessageFormat: $message: "The following SMTP error was encountered: {0}", $args: " ˙ÉÖbäF.kΩÆO¢è.>a2ß221 srv1213522.hstgr.cloud closing connection
+" (urlencoded: "%17%03%03%00%13%FA%83%85b%8AF.k%BD%AEO%A2%8F.%3E%F0a2%A7221%20srv1213522.hstgr.cloud%20closing%20connection%0D%0A"), MessageFormatter Error: "Invalid UTF-8 data in string argument: '': U_INVALID_CHAR_FOUND" (10)
+ERROR - 2026-01-13 04:16:22 --> Email: sendWithSmtp throwed ErrorException: stream_socket_enable_crypto(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1920
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'stream_socket_e...', '/home/parent/pu...', 1920)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1920): stream_socket_enable_crypto(Resource id #148, true, 121)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/TestEmail.php(29): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\TestEmail->index()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TestEmail))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-13 04:16:22 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-13 04:16:22 --> 220-srv1213522.hstgr.cloud ESMTP Exim 4.99.1 #2 Tue, 13 Jan 2026 04:16:22 +0000 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+hello: 250-srv1213522.hstgr.cloud Hello parentwithpurpose.in [2a02:4780:12:60c0::1]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250-STARTTLS
+250 HELP
+
+starttls: 220 TLS go ahead
+
+ERROR - 2026-01-13 04:16:22 --> Language.invalidMessageFormat: $message: "The following SMTP error was encountered: {0}", $args: " ‚%}¢9>£UKê∂EFcıQ221 srv1213522.hstgr.cloud closing connection
+" (urlencoded: "%17%03%03%00%13%F0%E2%06%25%7D%A29%3E%A3UK%02%90%B6EFc%F5Q221%20srv1213522.hstgr.cloud%20closing%20connection%0D%0A"), MessageFormatter Error: "Invalid UTF-8 data in string argument: '': U_INVALID_CHAR_FOUND" (10)
+ERROR - 2026-01-13 04:18:29 --> Email: sendWithSmtp throwed ErrorException: stream_socket_enable_crypto(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.hostinger.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1920
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'stream_socket_e...', '/home/parent/pu...', 1920)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1920): stream_socket_enable_crypto(Resource id #148, true, 121)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/TestEmail.php(18): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\TestEmail->index()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TestEmail))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-13 04:18:29 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-13 04:18:29 --> 220-srv1213522.hstgr.cloud ESMTP Exim 4.99.1 #2 Tue, 13 Jan 2026 04:18:29 +0000 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+hello: 250-srv1213522.hstgr.cloud Hello parentwithpurpose.in [2a02:4780:12:60c0::1]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250-STARTTLS
+250 HELP
+
+starttls: 220 TLS go ahead
+
+ERROR - 2026-01-13 04:18:34 --> Language.invalidMessageFormat: $message: "Failed to send AUTH LOGIN command. Error: {0}", $args: " xh¨ êÒú$Dr}„Ï”˘1øÄ503 AUTH command used when not advertised
+" (urlencoded: "%17%03%03%00%13xh%AC%CA%90%F1%9C%24Dr%7D%E3%1F%EC%D3%F91%BF%80503%20AUTH%20command%20used%20when%20not%20advertised%0D%0A"), MessageFormatter Error: "Invalid UTF-8 data in string argument: '': U_INVALID_CHAR_FOUND" (10)
+ERROR - 2026-01-13 04:18:34 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-13 04:18:34 --> 220-srv1213522.hstgr.cloud ESMTP Exim 4.99.1 #2 Tue, 13 Jan 2026 04:18:29 +0000 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+hello: 250-srv1213522.hstgr.cloud Hello parentwithpurpose.in [2a02:4780:12:60c0::1]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250-STARTTLS
+250 HELP
+
+starttls: 220 TLS go ahead
+
+Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+Failed to send AUTH LOGIN command. Error: {0}
+„ÄêWarning„ÄëAlso, invalid string(s) was passed to the Language class. See log file for details.

@@ -1,0 +1,18 @@
+ERROR - 2026-01-22 04:04:37 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1900
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Pe...', '/home/parent/pu...', 1900)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1900): fsockopen('ssl://smtp.gmai...', 465, NULL, NULL, 5)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/Admin/AuthorApproval.php(191): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/app/Controllers/Admin/AuthorApproval.php(71): App\Controllers\Admin\AuthorApproval->sendApprovalEmail(Object(stdClass))
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->approveAuthor()
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\AuthorApproval))
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2026-01-22 04:04:37 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-22 04:04:37 --> 

@@ -1,0 +1,138 @@
+CRITICAL - 2026-01-20 11:50:28 --> ErrorException: Undefined property: App\Controllers\Admin\AuthorApproval::$commonModel
+[Method: GET, Route: admin/login-approval]
+in APPPATH/Controllers/Admin/AuthorApproval.php on line 17.
+ 1 APPPATH/Controllers/Admin/AuthorApproval.php(17): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->approvalAuthors()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-20 11:51:00 --> ErrorException: Undefined property: App\Controllers\Admin\AuthorApproval::$commonModel
+[Method: GET, Route: admin/login-approval]
+in APPPATH/Controllers/Admin/AuthorApproval.php on line 18.
+ 1 APPPATH/Controllers/Admin/AuthorApproval.php(18): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->approvalAuthors()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-01-20 11:52:18 --> mysqli_sql_exception: Unknown column 'approved_at' in 'SET' in /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query()
+#1 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Models/CommonModel.php(24): CodeIgniter\Database\BaseBuilder->update()
+#5 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Controllers/Admin/AuthorApproval.php(59): App\Models\CommonModel->updateData()
+#6 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->approveAuthor()
+#7 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-01-20 11:52:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'approved_at' in 'SET'
+[Method: POST, Route: admin/approve-author]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query()
+ 2 APPPATH/Models/CommonModel.php(24): CodeIgniter\Database\BaseBuilder->update()
+ 3 APPPATH/Controllers/Admin/AuthorApproval.php(59): App\Models\CommonModel->updateData()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->approveAuthor()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-20 11:52:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'approved_at' in 'SET'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/CommonModel.php(24): CodeIgniter\Database\BaseBuilder->update()
+ 5 APPPATH/Controllers/Admin/AuthorApproval.php(59): App\Models\CommonModel->updateData()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->approveAuthor()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-20 11:52:18 --> [Caused by] mysqli_sql_exception: Unknown column 'approved_at' in 'SET'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/CommonModel.php(24): CodeIgniter\Database\BaseBuilder->update()
+ 6 APPPATH/Controllers/Admin/AuthorApproval.php(59): App\Models\CommonModel->updateData()
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->approveAuthor()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-20 12:18:08 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\CommonModel::getSingleRow
+[Method: POST, Route: admin/reject-author]
+in SYSTEMPATH/Model.php on line 930.
+ 1 APPPATH/Controllers/Admin/AuthorApproval.php(92): CodeIgniter\Model->__call()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->rejectAuthor()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-01-20 12:19:36 --> mysqli_sql_exception: Unknown column 'rejection_remark' in 'SET' in /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query()
+#1 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Models/CommonModel.php(32): CodeIgniter\Database\BaseBuilder->update()
+#5 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Controllers/Admin/AuthorApproval.php(102): App\Models\CommonModel->updateData()
+#6 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->rejectAuthor()
+#7 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2026-01-20 12:19:36 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'rejection_remark' in 'SET'
+[Method: POST, Route: admin/reject-author]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query()
+ 2 APPPATH/Models/CommonModel.php(32): CodeIgniter\Database\BaseBuilder->update()
+ 3 APPPATH/Controllers/Admin/AuthorApproval.php(102): App\Models\CommonModel->updateData()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->rejectAuthor()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-20 12:19:36 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'rejection_remark' in 'SET'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/CommonModel.php(32): CodeIgniter\Database\BaseBuilder->update()
+ 5 APPPATH/Controllers/Admin/AuthorApproval.php(102): App\Models\CommonModel->updateData()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->rejectAuthor()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-20 12:19:36 --> [Caused by] mysqli_sql_exception: Unknown column 'rejection_remark' in 'SET'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/CommonModel.php(32): CodeIgniter\Database\BaseBuilder->update()
+ 6 APPPATH/Controllers/Admin/AuthorApproval.php(102): App\Models\CommonModel->updateData()
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\AuthorApproval->rejectAuthor()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()

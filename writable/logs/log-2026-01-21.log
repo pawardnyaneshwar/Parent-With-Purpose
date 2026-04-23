@@ -1,0 +1,355 @@
+CRITICAL - 2026-01-21 08:47:28 --> ErrorException: Attempt to read property "name" on null
+[Method: GET, Route: author-login/dashboard]
+in APPPATH/Views/author-login/include/header.php on line 57.
+ 1 APPPATH/Views/author-login/include/header.php(57): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/include/header.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 5 APPPATH/Views/author-login/dashboard.php(16): CodeIgniter\View\View->include()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/dashboard.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 9 APPPATH/Controllers/AuthorLogin/Admin.php(92): view()
+10 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Admin->dashboard()
+11 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-21 08:47:34 --> ErrorException: Attempt to read property "name" on null
+[Method: GET, Route: author-login/dashboard]
+in APPPATH/Views/author-login/include/header.php on line 57.
+ 1 APPPATH/Views/author-login/include/header.php(57): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/include/header.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 5 APPPATH/Views/author-login/dashboard.php(16): CodeIgniter\View\View->include()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/dashboard.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 9 APPPATH/Controllers/AuthorLogin/Admin.php(92): view()
+10 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Admin->dashboard()
+11 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-21 08:47:35 --> ErrorException: Attempt to read property "name" on null
+[Method: GET, Route: author-login/dashboard]
+in APPPATH/Views/author-login/include/header.php on line 57.
+ 1 APPPATH/Views/author-login/include/header.php(57): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/include/header.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 5 APPPATH/Views/author-login/dashboard.php(16): CodeIgniter\View\View->include()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/dashboard.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 9 APPPATH/Controllers/AuthorLogin/Admin.php(92): view()
+10 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Admin->dashboard()
+11 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-21 08:47:35 --> ErrorException: Attempt to read property "name" on null
+[Method: GET, Route: author-login/dashboard]
+in APPPATH/Views/author-login/include/header.php on line 57.
+ 1 APPPATH/Views/author-login/include/header.php(57): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/include/header.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 5 APPPATH/Views/author-login/dashboard.php(16): CodeIgniter\View\View->include()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/dashboard.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 9 APPPATH/Controllers/AuthorLogin/Admin.php(92): view()
+10 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Admin->dashboard()
+11 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-21 08:47:36 --> ErrorException: Attempt to read property "name" on null
+[Method: GET, Route: author-login/dashboard]
+in APPPATH/Views/author-login/include/header.php on line 57.
+ 1 APPPATH/Views/author-login/include/header.php(57): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/include/header.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 5 APPPATH/Views/author-login/dashboard.php(16): CodeIgniter\View\View->include()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/dashboard.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 9 APPPATH/Controllers/AuthorLogin/Admin.php(92): view()
+10 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Admin->dashboard()
+11 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-21 08:47:51 --> ErrorException: Attempt to read property "name" on null
+[Method: GET, Route: author-login/blogs]
+in APPPATH/Views/author-login/include/header.php on line 57.
+ 1 APPPATH/Views/author-login/include/header.php(57): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/include/header.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 5 APPPATH/Views/author-login/blogs/all-blog.php(19): CodeIgniter\View\View->include()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/blogs/all-blog.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 9 APPPATH/Controllers/AuthorLogin/Blog.php(80): view()
+10 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->blogs()
+11 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-21 08:47:55 --> ErrorException: Attempt to read property "name" on null
+[Method: GET, Route: author-login/blogs]
+in APPPATH/Views/author-login/include/header.php on line 57.
+ 1 APPPATH/Views/author-login/include/header.php(57): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/include/header.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 5 APPPATH/Views/author-login/blogs/all-blog.php(19): CodeIgniter\View\View->include()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/author-login/blogs/all-blog.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 9 APPPATH/Controllers/AuthorLogin/Blog.php(80): view()
+10 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->blogs()
+11 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-21 08:48:15 --> ErrorException: Attempt to read property "name" on null
+[Method: GET, Route: profile]
+in APPPATH/Views/frontend/profile.php on line 28.
+ 1 APPPATH/Views/frontend/profile.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/profile.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Login.php(544): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Login->myProfile()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-01-21 08:48:21 --> ErrorException: Attempt to read property "name" on null
+[Method: GET, Route: profile]
+in APPPATH/Views/frontend/profile.php on line 28.
+ 1 APPPATH/Views/frontend/profile.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/profile.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Login.php(544): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Login->myProfile()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2026-01-21 09:39:24 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1900
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Pe...', '/home/parent/pu...', 1900)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1900): fsockopen('ssl://smtp.gmai...', 465, NULL, NULL, 5)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/Login.php(420): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Login->forgotPassword()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-21 09:39:24 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-21 09:39:24 --> 
+ERROR - 2026-01-21 09:42:21 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1900
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Pe...', '/home/parent/pu...', 1900)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1900): fsockopen('ssl://smtp.gmai...', 465, NULL, NULL, 5)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/Login.php(420): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Login->forgotPassword()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-21 09:42:21 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-21 09:42:21 --> 
+ERROR - 2026-01-21 09:46:35 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Peer certificate CN=`autoconfig.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1900
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Pe...', '/home/parent/pu...', 1900)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1900): fsockopen('ssl://smtp.gmai...', 465, NULL, NULL, 5)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/Login.php(264): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/app/Controllers/Login.php(125): App\Controllers\Login->sendRegisterEmail(Array)
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Login->registerSave()
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2026-01-21 09:46:35 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-01-21 09:46:35 --> 
+ERROR - 2026-01-21 09:46:35 --> Register email failed: Unable to send email using SMTP. Your server might not be configured to send mail using this method.<br><pre>Date: Wed, 21 Jan 2026 09:46:35 +0000
+From: &quot;Parent with Purpose Team&quot; &lt;notifications@parentwithpurpose.in&gt;
+Return-Path: &lt;notifications@parentwithpurpose.in&gt;
+To: dpawar8530@gmail.com
+Subject: =?UTF-8?Q?Registration=20Received=20=E2=80=93=20Awaiting=20Admin=20Appro?= =?UTF-8?Q?val?=
+Reply-To: &lt;notifications@parentwithpurpose.in&gt;
+User-Agent: CodeIgniter
+X-Sender: notifications@parentwithpurpose.in
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;6970a07b3e7ce8.02576165@parentwithpurpose.in&gt;
+Mime-Version: 1.0
+
+
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_6970a07b3e7ea3.86338412&quot;
+
+This is a multi-part message in MIME format.
+Your email application may not support this format.
+
+--B_ALT_6970a07b3e7ea3.86338412
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Dear Author,
+
+
+
+
+
+ Welcome to the Parent with Purpose community!
+
+ Thank you for registering as an author on our platform.
+ Your account has been created successfully and is currently
+ awaiting admin approval.
+
+
+
+
+
+ Your Registered Details:
+ Email Address: dpawar8530@gmail.com
+ Mobile Number: 9604636179
+
+
+
+
+
+ Once your profile is reviewed and approved by our admin team,
+ you will be able to:
+
+ Log in to your author account
+ Add and manage blogs &amp; posts
+ Access all Parent with Purpose author services
+
+
+
+
+
+
+ After approval, you may use the following links:
+
+ Author Login:
+
+ https://parentwithpurpose.in/author-login
+
+
+
+
+
+
+
+
+ You will receive a separate confirmation email once your account
+ has been approved by our admin team.
+
+
+
+
+
+ Warm regards,
+ Parent with Purpose Team
+
+
+
+
+
+
+
+ This is an automated email. Please do not reply to this message.
+
+ © 2026 Parent with Purpose. All rights reserved.
+
+
+--B_ALT_6970a07b3e7ea3.86338412
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+=0A&lt;!DOCTYPE html&gt;=0A&lt;html&gt;=0A&lt;head&gt;=0A    &lt;meta charset=3D&#039;UTF-8&#039;&gt;=0A    &lt;=
+title&gt;Registration Received&lt;/title&gt;=0A&lt;/head&gt;=0A=0A&lt;body style=3D&#039;margin:0;=
+ padding:0; background-color:#ffffff; font-family:Arial, Helvetica, sans-se=
+rif; color:#000000;&#039;&gt;=0A=0A&lt;table width=3D&#039;100%&#039; cellpadding=3D&#039;0&#039; cellspac=
+ing=3D&#039;0&#039;&gt;=0A&lt;tr&gt;=0A&lt;td align=3D&#039;center&#039; style=3D&#039;padding:40px 20px;&#039;&gt;=0A=
+=0A    &lt;!-- Logo --&gt;=0A    &lt;img src=3D&#039;https://parentwithpurpose.in/public/=
+front/images/logo_1.png&#039;=0A         alt=3D&#039;Parent with Purpose Logo&#039;=0A    =
+     style=3D&#039;max-width:150px; margin-bottom:30px; display:block; margin-le=
+ft:auto; margin-right:auto;&#039;&gt;=0A=0A    &lt;!-- Email Content --&gt;=0A    &lt;table =
+width=3D&#039;600&#039; cellpadding=3D&#039;0&#039; cellspacing=3D&#039;0&#039; style=3D&#039;max-width:600px;=
+&#039;&gt;=0A=0A        &lt;tr&gt;=0A            &lt;td style=3D&#039;font-size:18px; font-weight=
+:bold; padding-bottom:15px; text-align:left;&#039;&gt;=0A                Dear Autho=
+r,=0A            &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A            &lt;td =
+style=3D&#039;font-size:15px; line-height:1.6; padding-bottom:20px; text-align:l=
+eft;&#039;&gt;=0A                Welcome to the &lt;strong&gt;Parent with Purpose&lt;/strong=
+&gt; community!=0A                &lt;br&gt;&lt;br&gt;=0A                Thank you for reg=
+istering as an author on our platform.=0A                Your account has b=
+een created successfully and is currently=0A                &lt;strong&gt;awaitin=
+g admin approval&lt;/strong&gt;.=0A            &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A       =
+ &lt;tr&gt;=0A            &lt;td style=3D&#039;font-size:15px; line-height:1.6; padding-b=
+ottom:20px; text-align:left;&#039;&gt;=0A                &lt;strong&gt;Your Registered De=
+tails:&lt;/strong&gt;&lt;br&gt;=0A                Email Address: dpawar8530@gmail.com&lt;b=
+r&gt;=0A                Mobile Number: 9604636179=0A            &lt;/td&gt;=0A      =
+  &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A            &lt;td style=3D&#039;font-size:15px; line-h=
+eight:1.6; padding-bottom:20px; text-align:left;&#039;&gt;=0A                Once y=
+our profile is reviewed and approved by our admin team,=0A                y=
+ou will be able to:=0A                &lt;ul style=3D&#039;margin:10px 0 0 18px; pa=
+dding:0;&#039;&gt;=0A                    &lt;li&gt;Log in to your author account&lt;/li&gt;=0A =
+                   &lt;li&gt;Add and manage blogs &amp; posts&lt;/li&gt;=0A                =
+    &lt;li&gt;Access all Parent with Purpose author services&lt;/li&gt;=0A             =
+   &lt;/ul&gt;=0A            &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A          =
+  &lt;td style=3D&#039;font-size:15px; line-height:1.6; padding-bottom:20px; text-a=
+lign:left;&#039;&gt;=0A                After approval, you may use the following li=
+nks:=0A                &lt;br&gt;&lt;br&gt;=0A                &lt;strong&gt;Author Login:&lt;/st=
+rong&gt;&lt;br&gt;=0A                &lt;a href=3D&#039;https://parentwithpurpose.in/author-=
+login&#039;=0A                   style=3D&#039;color:#1a73e8; text-decoration:none; f=
+ont-weight:bold;&#039;&gt;=0A                    https://parentwithpurpose.in/autho=
+r-login=0A                &lt;/a&gt;=0A                &lt;br&gt;=0A               =0A =
+           &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A            &lt;td style=
+=3D&#039;font-size:15px; text-align:left;&#039;&gt;=0A                You will receive a=
+ separate confirmation email once your account=0A                has been a=
+pproved by our admin team.=0A            &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A       =
+ &lt;tr&gt;=0A            &lt;td style=3D&#039;font-size:15px; text-align:left; padding-t=
+op:15px;&#039;&gt;=0A                Warm regards,&lt;br&gt;=0A                &lt;strong&gt;Pa=
+rent with Purpose Team&lt;/strong&gt;=0A            &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A  =
+  &lt;/table&gt;=0A=0A    &lt;!-- Footer --&gt;=0A    &lt;div style=3D&#039;font-size:12px; col=
+or:#666666; margin-top:50px; text-align:center;&#039;&gt;=0A        This is an auto=
+mated email. Please do not reply to this message.=0A        &lt;br&gt;&lt;br&gt;=0A    =
+    =C2=A9 2026 Parent with Purpose. All rights reserved.=0A    &lt;/div&gt;=0A=
+=0A&lt;/td&gt;=0A&lt;/tr&gt;=0A&lt;/table&gt;=0A=0A&lt;/body&gt;=0A&lt;/html&gt;
+
+--B_ALT_6970a07b3e7ea3.86338412--</pre>

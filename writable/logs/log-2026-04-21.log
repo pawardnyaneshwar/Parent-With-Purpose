@@ -1,0 +1,79 @@
+ERROR - 2026-04-21 10:49:37 --> mysqli_sql_exception: Duplicate entry 'test' for key 'slug' in /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `pp...', 0)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pp...')
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pp...')
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pp...', Array, false)
+#4 /home/parent/public_html/app/Models/CommonModel.php(25): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 /home/parent/public_html/app/Controllers/Admin/Course.php(66): App\Models\CommonModel->insertData('pp_courses', Array)
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\Course->createCourse()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Course))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-04-21 10:49:47 --> mysqli_sql_exception: Duplicate entry 'test' for key 'slug' in /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `pp...', 0)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pp...')
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pp...')
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pp...', Array, false)
+#4 /home/parent/public_html/app/Models/CommonModel.php(25): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 /home/parent/public_html/app/Controllers/Admin/Course.php(66): App\Models\CommonModel->insertData('pp_courses', Array)
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\Course->createCourse()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Course))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-04-21 10:50:00 --> mysqli_sql_exception: Duplicate entry 'test' for key 'slug' in /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `pp...', 0)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pp...')
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pp...')
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pp...', Array, false)
+#4 /home/parent/public_html/app/Models/CommonModel.php(25): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 /home/parent/public_html/app/Controllers/Admin/Course.php(66): App\Models\CommonModel->insertData('pp_courses', Array)
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\Course->createCourse()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Course))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-04-21 14:04:18 --> mysqli_sql_exception: Duplicate column name 'gender' in /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query()
+#1 /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/Database/Forge.php(772): CodeIgniter\Database\BaseConnection->query()
+#4 /home/dnyaneshwar/Music/Parent-Purpose/app/Database/Migrations/2026-04-21-083320_AddGenderAndAgeToProducts.php(23): CodeIgniter\Database\Forge->addColumn()
+#5 /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(876): App\Database\Migrations\AddGenderAndAgeToProducts->up()
+#6 /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate()
+#7 /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 /home/dnyaneshwar/Music/Parent-Purpose/vendor/codeigniter4/framework/system/Boot.php(104): CodeIgniter\Boot::runCommand()
+#12 /home/dnyaneshwar/Music/Parent-Purpose/spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+CRITICAL - 2026-04-21 16:02:30 --> ErrorException: Undefined variable $menus
+[Method: GET, Route: kids-names]
+in APPPATH/Views/frontend/include/navbar.php on line 449.
+ 1 APPPATH/Views/frontend/include/navbar.php(449): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/dnyaneshwar/Music/Parent-Purpose/app/Views/frontend/include/navbar.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 5 APPPATH/Views/frontend/names/index.php(2): CodeIgniter\View\View->include()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/dnyaneshwar/Music/Parent-Purpose/app/Views/frontend/names/index.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 9 APPPATH/Controllers/Names.php(23): view()
+10 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Names->index()
+11 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()

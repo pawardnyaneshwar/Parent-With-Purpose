@@ -1,0 +1,126 @@
+CRITICAL - 2025-12-20 04:45:23 --> ErrorException: Attempt to read property "slug" on string
+[Method: GET, Route: author/admin-1-admin]
+in APPPATH/Views/frontend/author/author.php on line 293.
+ 1 APPPATH/Views/frontend/author/author.php(293): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/author/author.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Author.php(104): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Author->author()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-12-20 04:45:27 --> ErrorException: Attempt to read property "slug" on string
+[Method: GET, Route: author/admin-1-admin]
+in APPPATH/Views/frontend/author/author.php on line 293.
+ 1 APPPATH/Views/frontend/author/author.php(293): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/author/author.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Author.php(104): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Author->author()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-12-20 04:45:33 --> ErrorException: Attempt to read property "slug" on string
+[Method: GET, Route: author/admin-1-admin]
+in APPPATH/Views/frontend/author/author.php on line 293.
+ 1 APPPATH/Views/frontend/author/author.php(293): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/author/author.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Author.php(104): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Author->author()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-12-20 04:47:44 --> ErrorException: Attempt to read property "slug" on string
+[Method: GET, Route: author/admin-1-admin]
+in APPPATH/Views/frontend/author/author.php on line 293.
+ 1 APPPATH/Views/frontend/author/author.php(293): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/author/author.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Author.php(104): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Author->author()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-12-20 04:48:32 --> ErrorException: Attempt to read property "slug" on string
+[Method: GET, Route: author/admin-1-admin]
+in APPPATH/Views/frontend/author/author.php on line 293.
+ 1 APPPATH/Views/frontend/author/author.php(293): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/author/author.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Author.php(104): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Author->author()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-12-20 04:48:40 --> ErrorException: Attempt to read property "slug" on string
+[Method: GET, Route: author/admin-1-admin]
+in APPPATH/Views/frontend/author/author.php on line 293.
+ 1 APPPATH/Views/frontend/author/author.php(293): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/author/author.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Author.php(104): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Author->author()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-12-20 04:48:45 --> ErrorException: Attempt to read property "slug" on string
+[Method: GET, Route: author/admin-1-admin]
+in APPPATH/Views/frontend/author/author.php on line 293.
+ 1 APPPATH/Views/frontend/author/author.php(293): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/author/author.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Author.php(104): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Author->author()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-12-20 04:49:08 --> ErrorException: Attempt to read property "slug" on string
+[Method: GET, Route: author/admin-1-admin]
+in APPPATH/Views/frontend/author/author.php on line 293.
+ 1 APPPATH/Views/frontend/author/author.php(293): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/author/author.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Author.php(104): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Author->author()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-12-20 04:50:08 --> ErrorException: Attempt to read property "slug" on string
+[Method: GET, Route: author/admin-1-admin]
+in APPPATH/Views/frontend/author/author.php on line 293.
+ 1 APPPATH/Views/frontend/author/author.php(293): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/author/author.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Author.php(104): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Author->author()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()

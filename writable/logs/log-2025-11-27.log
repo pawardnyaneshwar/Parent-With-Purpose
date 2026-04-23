@@ -1,0 +1,285 @@
+CRITICAL - 2025-11-27 04:34:34 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/category/all-category.php"
+[Method: GET, Route: admin/categories]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 3 APPPATH/Controllers/Admin/Category.php(24): view()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Category->index()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 04:49:17 --> ErrorException: finfo_file(/tmp/phpQ03MWq): Failed to open stream: No such file or directory
+[Method: POST, Route: admin/create-category]
+in SYSTEMPATH/Files/File.php on line 137.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/Files/File.php(137): finfo_file()
+ 3 APPPATH/Controllers/Admin/Category.php(66): CodeIgniter\Files\File->getMimeType()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Category->createCategory()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-11-27 04:53:04 --> mysqli_sql_exception: Column 'name' cannot be null in /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query()
+#1 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Controllers/Admin/Category.php(93): App\Models\CommonModel->insertData()
+#6 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\Category->createCategory()
+#7 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-11-27 04:53:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'name' cannot be null
+[Method: POST, Route: admin/create-category]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 2 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+ 3 APPPATH/Controllers/Admin/Category.php(93): App\Models\CommonModel->insertData()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Category->createCategory()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 04:53:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'name' cannot be null
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH/Controllers/Admin/Category.php(93): App\Models\CommonModel->insertData()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Category->createCategory()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 04:53:04 --> [Caused by] mysqli_sql_exception: Column 'name' cannot be null
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH/Controllers/Admin/Category.php(93): App\Models\CommonModel->insertData()
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Category->createCategory()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-11-27 04:54:24 --> mysqli_sql_exception: Column 'name' cannot be null in /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query()
+#1 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Controllers/Admin/Category.php(93): App\Models\CommonModel->insertData()
+#6 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\Category->createCategory()
+#7 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-11-27 04:54:24 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'name' cannot be null
+[Method: POST, Route: admin/create-category]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 2 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+ 3 APPPATH/Controllers/Admin/Category.php(93): App\Models\CommonModel->insertData()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Category->createCategory()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 04:54:24 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'name' cannot be null
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH/Controllers/Admin/Category.php(93): App\Models\CommonModel->insertData()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Category->createCategory()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 04:54:24 --> [Caused by] mysqli_sql_exception: Column 'name' cannot be null
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH/Controllers/Admin/Category.php(93): App\Models\CommonModel->insertData()
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Category->createCategory()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 06:25:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/subcategories/all-subcategory.php"
+[Method: GET, Route: admin/subcategories]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 3 APPPATH/Controllers/Admin/Sub_Category.php(37): view()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Sub_Category->index()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 06:27:26 --> ErrorException: Attempt to read property "id" on string
+[Method: GET, Route: admin/add-subcategory]
+in APPPATH/Views/admin/sub-categories/add-sub-category.php on line 51.
+ 1 APPPATH/Views/admin/sub-categories/add-sub-category.php(51): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/sub-categories/add-sub-category.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Sub_Category.php(57): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Sub_Category->addSubcategory()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 06:30:48 --> ErrorException: Attempt to read property "id" on string
+[Method: GET, Route: admin/add-subcategory]
+in APPPATH/Views/admin/sub-categories/add-sub-category.php on line 51.
+ 1 APPPATH/Views/admin/sub-categories/add-sub-category.php(51): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/sub-categories/add-sub-category.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Sub_Category.php(57): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Sub_Category->addSubcategory()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-11-27 06:32:42 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`u367712418_parent_purpose`.`pp_subcategories`, CONSTRAINT `fk_sub_parent` FOREIGN KEY (`parent_sub_id`) REFERENCES `pp_subcategories` (`id`) ON DELETE CASCADE) in /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query()
+#1 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Controllers/Admin/Sub_Category.php(87): App\Models\CommonModel->insertData()
+#6 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\Sub_Category->createSubcategory()
+#7 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-11-27 06:32:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`u367712418_parent_purpose`.`pp_subcategories`, CONSTRAINT `fk_sub_parent` FOREIGN KEY (`parent_sub_id`) REFERENCES `pp_subcategories` (`id`) ON DELETE CASCADE)
+[Method: POST, Route: admin/create-subcategory]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 2 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+ 3 APPPATH/Controllers/Admin/Sub_Category.php(87): App\Models\CommonModel->insertData()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Sub_Category->createSubcategory()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 06:32:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`u367712418_parent_purpose`.`pp_subcategories`, CONSTRAINT `fk_sub_parent` FOREIGN KEY (`parent_sub_id`) REFERENCES `pp_subcategories` (`id`) ON DELETE CASCADE)
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+ 5 APPPATH/Controllers/Admin/Sub_Category.php(87): App\Models\CommonModel->insertData()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Sub_Category->createSubcategory()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 06:32:42 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`u367712418_parent_purpose`.`pp_subcategories`, CONSTRAINT `fk_sub_parent` FOREIGN KEY (`parent_sub_id`) REFERENCES `pp_subcategories` (`id`) ON DELETE CASCADE)
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert()
+ 6 APPPATH/Controllers/Admin/Sub_Category.php(87): App\Models\CommonModel->insertData()
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Sub_Category->createSubcategory()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 09:16:11 --> ErrorException: Undefined property: stdClass::$is_main_menu_blog
+[Method: GET, Route: admin/blogs]
+in APPPATH/Views/admin/blogs/all-blog.php on line 90.
+ 1 APPPATH/Views/admin/blogs/all-blog.php(90): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/blogs/all-blog.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Blog.php(34): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blog->blogs()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 09:19:01 --> ErrorException: Undefined property: stdClass::$is_main_menu_blog
+[Method: GET, Route: admin/blogs]
+in APPPATH/Views/admin/blogs/all-blog.php on line 93.
+ 1 APPPATH/Views/admin/blogs/all-blog.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/blogs/all-blog.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Blog.php(34): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blog->blogs()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 09:47:47 --> ErrorException: Undefined variable $metatitle
+[Method: GET, Route: admin/edit-blog/1]
+in APPPATH/Views/admin/include/head.php on line 2.
+ 1 APPPATH/Views/admin/include/head.php(2): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/include/head.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 5 APPPATH/Views/admin/blogs/edit-blog.php(5): CodeIgniter\View\View->include()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/blogs/edit-blog.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 9 APPPATH/Controllers/Admin/Blog.php(95): view()
+10 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blog->editBlog()
+11 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 09:49:19 --> ArgumentCountError: Too few arguments to function App\Controllers\Admin\Blog::getSubcategories(), 0 passed in /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php on line 933 and exactly 1 expected
+[Method: GET, Route: admin/get-subcategories-by-category]
+in APPPATH/Controllers/Admin/Blog.php on line 145.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blog->getSubcategories()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-27 09:51:33 --> ErrorException: Cannot redeclare App\Controllers\Admin\Blog::getSubcategories()
+[Method: GET, Route: admin/add-blog]
+in APPPATH/Controllers/Admin/Blog.php on line 187.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

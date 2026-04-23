@@ -1,0 +1,492 @@
+CRITICAL - 2025-11-21 05:09:02 --> CodeIgniter\Router\Exceptions\RouterException: The namespace delimiter is a backslash (\), not a slash (/). Route handler: "\App\Controllers\Admin/Admin::login"
+[Method: GET, Route: admin]
+in SYSTEMPATH/Router/Router.php on line 496.
+ 1 SYSTEMPATH/Router/Router.php(496): CodeIgniter\Router\Exceptions\RouterException::forInvalidControllerName()
+ 2 SYSTEMPATH/Router/Router.php(213): CodeIgniter\Router\Router->checkRoutes()
+ 3 SYSTEMPATH/CodeIgniter.php(832): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 6 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 05:09:08 --> CodeIgniter\Router\Exceptions\RouterException: The namespace delimiter is a backslash (\), not a slash (/). Route handler: "\App\Controllers\Admin/Admin::login"
+[Method: GET, Route: admin]
+in SYSTEMPATH/Router/Router.php on line 496.
+ 1 SYSTEMPATH/Router/Router.php(496): CodeIgniter\Router\Exceptions\RouterException::forInvalidControllerName()
+ 2 SYSTEMPATH/Router/Router.php(213): CodeIgniter\Router\Router->checkRoutes()
+ 3 SYSTEMPATH/CodeIgniter.php(832): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 6 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 05:10:15 --> CodeIgniter\Router\Exceptions\RouterException: The namespace delimiter is a backslash (\), not a slash (/). Route handler: "\App\Controllers\Admin/Admin::login"
+[Method: GET, Route: admin]
+in SYSTEMPATH/Router/Router.php on line 496.
+ 1 SYSTEMPATH/Router/Router.php(496): CodeIgniter\Router\Exceptions\RouterException::forInvalidControllerName()
+ 2 SYSTEMPATH/Router/Router.php(213): CodeIgniter\Router\Router->checkRoutes()
+ 3 SYSTEMPATH/CodeIgniter.php(832): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 6 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 05:12:17 --> Error: Class "App\Controllers\Admin\BaseController" not found
+[Method: GET, Route: admin]
+in APPPATH/Controllers/Admin/Admin.php on line 10.
+ 1 FCPATH/vendor/composer/ClassLoader.php(576): include()
+ 2 FCPATH/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+ 3 [internal function]: Composer\Autoload\ClassLoader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(885): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 05:28:55 --> Error: Class "App\Models\AdminModel" not found
+[Method: POST, Route: admin/login]
+in APPPATH/Controllers/Admin/Admin.php on line 63.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->adminLogin()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 05:28:57 --> Error: Class "App\Models\AdminModel" not found
+[Method: POST, Route: admin/login]
+in APPPATH/Controllers/Admin/Admin.php on line 63.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->adminLogin()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 05:28:57 --> Error: Class "App\Models\AdminModel" not found
+[Method: POST, Route: admin/login]
+in APPPATH/Controllers/Admin/Admin.php on line 63.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->adminLogin()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 05:28:57 --> Error: Class "App\Models\AdminModel" not found
+[Method: POST, Route: admin/login]
+in APPPATH/Controllers/Admin/Admin.php on line 63.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->adminLogin()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 05:28:58 --> Error: Class "App\Models\AdminModel" not found
+[Method: POST, Route: admin/login]
+in APPPATH/Controllers/Admin/Admin.php on line 63.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->adminLogin()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 05:29:03 --> Error: Class "App\Models\AdminModel" not found
+[Method: POST, Route: admin/login]
+in APPPATH/Controllers/Admin/Admin.php on line 63.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->adminLogin()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 05:29:03 --> Error: Class "App\Models\AdminModel" not found
+[Method: POST, Route: admin/login]
+in APPPATH/Controllers/Admin/Admin.php on line 63.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->adminLogin()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 05:29:04 --> Error: Class "App\Models\AdminModel" not found
+[Method: POST, Route: admin/login]
+in APPPATH/Controllers/Admin/Admin.php on line 63.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->adminLogin()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:17:00 --> CodeIgniter\Filters\Exceptions\FilterException: "isAdminLoggedIn" filter must have a matching alias defined.
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Filters/Filters.php on line 590.
+ 1 SYSTEMPATH/Filters/Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias()
+ 2 SYSTEMPATH/Filters/Filters.php(641): CodeIgniter\Filters\Filters->enableFilter()
+ 3 SYSTEMPATH/CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:17:02 --> CodeIgniter\Filters\Exceptions\FilterException: "isAdminLoggedIn" filter must have a matching alias defined.
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Filters/Filters.php on line 590.
+ 1 SYSTEMPATH/Filters/Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias()
+ 2 SYSTEMPATH/Filters/Filters.php(641): CodeIgniter\Filters\Filters->enableFilter()
+ 3 SYSTEMPATH/CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:17:02 --> CodeIgniter\Filters\Exceptions\FilterException: "isAdminLoggedIn" filter must have a matching alias defined.
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Filters/Filters.php on line 590.
+ 1 SYSTEMPATH/Filters/Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias()
+ 2 SYSTEMPATH/Filters/Filters.php(641): CodeIgniter\Filters\Filters->enableFilter()
+ 3 SYSTEMPATH/CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:17:03 --> CodeIgniter\Filters\Exceptions\FilterException: "isAdminLoggedIn" filter must have a matching alias defined.
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Filters/Filters.php on line 590.
+ 1 SYSTEMPATH/Filters/Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias()
+ 2 SYSTEMPATH/Filters/Filters.php(641): CodeIgniter\Filters\Filters->enableFilter()
+ 3 SYSTEMPATH/CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:17:03 --> CodeIgniter\Filters\Exceptions\FilterException: "isAdminLoggedIn" filter must have a matching alias defined.
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Filters/Filters.php on line 590.
+ 1 SYSTEMPATH/Filters/Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias()
+ 2 SYSTEMPATH/Filters/Filters.php(641): CodeIgniter\Filters\Filters->enableFilter()
+ 3 SYSTEMPATH/CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:17:03 --> CodeIgniter\Filters\Exceptions\FilterException: "isAdminLoggedIn" filter must have a matching alias defined.
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Filters/Filters.php on line 590.
+ 1 SYSTEMPATH/Filters/Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias()
+ 2 SYSTEMPATH/Filters/Filters.php(641): CodeIgniter\Filters\Filters->enableFilter()
+ 3 SYSTEMPATH/CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:17:03 --> CodeIgniter\Filters\Exceptions\FilterException: "isAdminLoggedIn" filter must have a matching alias defined.
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Filters/Filters.php on line 590.
+ 1 SYSTEMPATH/Filters/Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias()
+ 2 SYSTEMPATH/Filters/Filters.php(641): CodeIgniter\Filters\Filters->enableFilter()
+ 3 SYSTEMPATH/CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:17:03 --> CodeIgniter\Filters\Exceptions\FilterException: "isAdminLoggedIn" filter must have a matching alias defined.
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Filters/Filters.php on line 590.
+ 1 SYSTEMPATH/Filters/Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias()
+ 2 SYSTEMPATH/Filters/Filters.php(641): CodeIgniter\Filters\Filters->enableFilter()
+ 3 SYSTEMPATH/CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:17:04 --> CodeIgniter\Filters\Exceptions\FilterException: "isAdminLoggedIn" filter must have a matching alias defined.
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Filters/Filters.php on line 590.
+ 1 SYSTEMPATH/Filters/Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias()
+ 2 SYSTEMPATH/Filters/Filters.php(641): CodeIgniter\Filters\Filters->enableFilter()
+ 3 SYSTEMPATH/CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:17:04 --> CodeIgniter\Filters\Exceptions\FilterException: "isAdminLoggedIn" filter must have a matching alias defined.
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Filters/Filters.php on line 590.
+ 1 SYSTEMPATH/Filters/Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias()
+ 2 SYSTEMPATH/Filters/Filters.php(641): CodeIgniter\Filters\Filters->enableFilter()
+ 3 SYSTEMPATH/CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:17:06 --> CodeIgniter\Filters\Exceptions\FilterException: "isAdminLoggedIn" filter must have a matching alias defined.
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Filters/Filters.php on line 590.
+ 1 SYSTEMPATH/Filters/Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias()
+ 2 SYSTEMPATH/Filters/Filters.php(641): CodeIgniter\Filters\Filters->enableFilter()
+ 3 SYSTEMPATH/CodeIgniter.php(467): CodeIgniter\Filters\Filters->enableFilters()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-11-21 06:21:24 --> mysqli_sql_exception: Table 'u367712418_parent_purpose.liv_admin' doesn't exist in /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query()
+#1 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Models/CommonModel.php(50): CodeIgniter\Database\BaseBuilder->getWhere()
+#5 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/include/header.php(7): App\Models\CommonModel->fs()
+#6 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/View/View.php(224): include('/home/u36771241...')
+#7 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#8 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/View/View.php(475): CodeIgniter\View\View->render()
+#9 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/dashboard.php(16): CodeIgniter\View\View->include()
+#10 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/View/View.php(224): include('/home/u36771241...')
+#11 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Common.php(1173): CodeIgniter\View\View->render()
+#13 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Controllers/Admin/Admin.php(34): view()
+#14 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\Admin->dashboard()
+#15 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#16 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#17 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#18 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#19 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/index.php(59): CodeIgniter\Boot::bootWeb()
+#20 {main}
+CRITICAL - 2025-11-21 06:21:24 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'u367712418_parent_purpose.liv_admin' doesn't exist
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+ 2 APPPATH/Models/CommonModel.php(50): CodeIgniter\Database\BaseBuilder->getWhere()
+ 3 APPPATH/Views/admin/include/header.php(7): App\Models\CommonModel->fs()
+ 4 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/include/header.php')
+ 5 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 7 APPPATH/Views/admin/dashboard.php(16): CodeIgniter\View\View->include()
+ 8 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/dashboard.php')
+ 9 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+10 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+11 APPPATH/Controllers/Admin/Admin.php(34): view()
+12 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->dashboard()
+13 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+14 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+15 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+17 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:21:24 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'u367712418_parent_purpose.liv_admin' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/CommonModel.php(50): CodeIgniter\Database\BaseBuilder->getWhere()
+ 5 APPPATH/Views/admin/include/header.php(7): App\Models\CommonModel->fs()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/include/header.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 9 APPPATH/Views/admin/dashboard.php(16): CodeIgniter\View\View->include()
+10 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/dashboard.php')
+11 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+13 APPPATH/Controllers/Admin/Admin.php(34): view()
+14 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->dashboard()
+15 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+16 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+17 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+18 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+19 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:21:24 --> [Caused by] mysqli_sql_exception: Table 'u367712418_parent_purpose.liv_admin' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/CommonModel.php(50): CodeIgniter\Database\BaseBuilder->getWhere()
+ 6 APPPATH/Views/admin/include/header.php(7): App\Models\CommonModel->fs()
+ 7 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/include/header.php')
+ 8 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+10 APPPATH/Views/admin/dashboard.php(16): CodeIgniter\View\View->include()
+11 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/dashboard.php')
+12 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+13 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+14 APPPATH/Controllers/Admin/Admin.php(34): view()
+15 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->dashboard()
+16 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+17 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+18 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+19 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+20 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-11-21 06:21:51 --> mysqli_sql_exception: Table 'u367712418_parent_purpose.liv_admin' doesn't exist in /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query()
+#1 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Models/CommonModel.php(50): CodeIgniter\Database\BaseBuilder->getWhere()
+#5 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/include/header.php(7): App\Models\CommonModel->fs()
+#6 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/View/View.php(224): include('/home/u36771241...')
+#7 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#8 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/View/View.php(475): CodeIgniter\View\View->render()
+#9 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/dashboard.php(16): CodeIgniter\View\View->include()
+#10 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/View/View.php(224): include('/home/u36771241...')
+#11 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#12 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Common.php(1173): CodeIgniter\View\View->render()
+#13 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Controllers/Admin/Admin.php(34): view()
+#14 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\Admin->dashboard()
+#15 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#16 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#17 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#18 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#19 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/index.php(59): CodeIgniter\Boot::bootWeb()
+#20 {main}
+CRITICAL - 2025-11-21 06:21:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'u367712418_parent_purpose.liv_admin' doesn't exist
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+ 2 APPPATH/Models/CommonModel.php(50): CodeIgniter\Database\BaseBuilder->getWhere()
+ 3 APPPATH/Views/admin/include/header.php(7): App\Models\CommonModel->fs()
+ 4 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/include/header.php')
+ 5 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 7 APPPATH/Views/admin/dashboard.php(16): CodeIgniter\View\View->include()
+ 8 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/dashboard.php')
+ 9 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+10 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+11 APPPATH/Controllers/Admin/Admin.php(34): view()
+12 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->dashboard()
+13 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+14 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+15 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+17 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:21:51 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'u367712418_parent_purpose.liv_admin' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/CommonModel.php(50): CodeIgniter\Database\BaseBuilder->getWhere()
+ 5 APPPATH/Views/admin/include/header.php(7): App\Models\CommonModel->fs()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/include/header.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 9 APPPATH/Views/admin/dashboard.php(16): CodeIgniter\View\View->include()
+10 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/dashboard.php')
+11 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+13 APPPATH/Controllers/Admin/Admin.php(34): view()
+14 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->dashboard()
+15 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+16 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+17 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+18 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+19 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:21:51 --> [Caused by] mysqli_sql_exception: Table 'u367712418_parent_purpose.liv_admin' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/CommonModel.php(50): CodeIgniter\Database\BaseBuilder->getWhere()
+ 6 APPPATH/Views/admin/include/header.php(7): App\Models\CommonModel->fs()
+ 7 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/include/header.php')
+ 8 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+10 APPPATH/Views/admin/dashboard.php(16): CodeIgniter\View\View->include()
+11 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/dashboard.php')
+12 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+13 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+14 APPPATH/Controllers/Admin/Admin.php(34): view()
+15 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->dashboard()
+16 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+17 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+18 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+19 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+20 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:23:20 --> ErrorException: Undefined variable $totalcustomers
+[Method: GET, Route: admin/dashboard]
+in APPPATH/Views/admin/dashboard.php on line 28.
+ 1 APPPATH/Views/admin/dashboard.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/admin/dashboard.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin/Admin.php(34): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Admin->dashboard()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 06:43:40 --> Error: Class "App\Controllers\Admin\BaseController" not found
+[Method: GET, Route: admin/system/users]
+in APPPATH/Controllers/Admin/System.php on line 11.
+ 1 FCPATH/vendor/composer/ClassLoader.php(576): include()
+ 2 FCPATH/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+ 3 [internal function]: Composer\Autoload\ClassLoader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(885): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-11-21 07:04:19 --> mysqli_sql_exception: Table 'u367712418_parent_purpose.pp_authors' doesn't exist in /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query()
+#1 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Models/CommonModel.php(88): CodeIgniter\Database\BaseBuilder->getWhere()
+#5 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Controllers/Admin/System.php(101): App\Models\CommonModel->allFetchd()
+#6 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\System->author()
+#7 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+#11 /home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-11-21 07:04:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'u367712418_parent_purpose.pp_authors' doesn't exist
+[Method: GET, Route: admin/system/authors]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+ 2 APPPATH/Models/CommonModel.php(88): CodeIgniter\Database\BaseBuilder->getWhere()
+ 3 APPPATH/Controllers/Admin/System.php(101): App\Models\CommonModel->allFetchd()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\System->author()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 07:04:19 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'u367712418_parent_purpose.pp_authors' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+ 4 APPPATH/Models/CommonModel.php(88): CodeIgniter\Database\BaseBuilder->getWhere()
+ 5 APPPATH/Controllers/Admin/System.php(101): App\Models\CommonModel->allFetchd()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\System->author()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 07:04:19 --> [Caused by] mysqli_sql_exception: Table 'u367712418_parent_purpose.pp_authors' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1787): CodeIgniter\Database\BaseConnection->query()
+ 5 APPPATH/Models/CommonModel.php(88): CodeIgniter\Database\BaseBuilder->getWhere()
+ 6 APPPATH/Controllers/Admin/System.php(101): App\Models\CommonModel->allFetchd()
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\System->author()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-11-21 07:26:33 --> Error: Call to undefined function set_value()
+[Method: GET, Route: admin/system/add-user]
+in APPPATH/Views/admin/system/add-user.php on line 48.
+ 1 SYSTEMPATH/View/View.php(224): include()
+ 2 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 4 APPPATH/Controllers/Admin/System.php(30): view()
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\System->addUser()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 8 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()

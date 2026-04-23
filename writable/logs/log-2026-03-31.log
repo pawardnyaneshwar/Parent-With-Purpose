@@ -1,0 +1,334 @@
+CRITICAL - 2026-03-31 13:31:25 --> ErrorException: Cannot redeclare Config\Email::$SMTPUser
+[Method: POST, Route: register-save]
+in APPPATH/Config/Email.php on line 14.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2026-03-31 13:35:30 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-03-31 13:35:30 --> 220-srv1213522.hstgr.cloud ESMTP Exim 4.99.1 #2 Tue, 31 Mar 2026 08:05:28 +0000 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+hello: 250-srv1213522.hstgr.cloud Hello parentwithpurpose.in [72.61.243.63]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+Failed to authenticate password. Error: 535 Incorrect authentication data
+
+ERROR - 2026-03-31 13:35:30 --> Register email failed: 220-srv1213522.hstgr.cloud ESMTP Exim 4.99.1 #2 Tue, 31 Mar 2026 08:05:28 +0000 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+<br><pre>hello: 250-srv1213522.hstgr.cloud Hello parentwithpurpose.in [72.61.243.63]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+</pre>Failed to authenticate password. Error: 535 Incorrect authentication data
+<br>Unable to send email using SMTP. Your server might not be configured to send mail using this method.<br><pre>Date: Tue, 31 Mar 2026 13:35:28 +0530
+From: &quot;Parent with Purpose&quot; &lt;hello@parentwithpurpose.in&gt;
+Return-Path: &lt;hello@parentwithpurpose.in&gt;
+To: dpawar8530@gmail.com
+Subject: =?UTF-8?Q?Registration=20Received=20=E2=80=93=20Awaiting=20Admin=20Appro?= =?UTF-8?Q?val?=
+Reply-To: &lt;hello@parentwithpurpose.in&gt;
+User-Agent: CodeIgniter
+X-Sender: hello@parentwithpurpose.in
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;69cb8048949af9.67927193@parentwithpurpose.in&gt;
+Mime-Version: 1.0
+
+
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_69cb8048949c18.87791234&quot;
+
+This is a multi-part message in MIME format.
+Your email application may not support this format.
+
+--B_ALT_69cb8048949c18.87791234
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Dear Dnyaneshwar Vishnu Pawar,
+
+
+
+
+
+ Welcome to Parent with Purpose!
+ Your account has been created successfully and is currently
+ awaiting admin approval.
+
+
+
+
+
+ Your Registered Details:
+ Email: dpawar8530@gmail.com
+ Password: Admin@123
+ Mobile: 09604636179
+
+
+
+
+
+ Author Login:
+
+ https://parentwithpurpose.in/author-login
+
+
+
+
+
+
+ Warm regards,
+ Parent with Purpose Team
+
+
+
+
+
+
+ This is an automated email. Please do not reply.
+ Â© 2026 Parent with Purpose. All rights reserved.
+
+
+--B_ALT_69cb8048949c18.87791234
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+=0A&lt;!DOCTYPE html&gt;=0A&lt;html&gt;=0A&lt;head&gt;=0A    &lt;meta charset=3D&#039;UTF-8&#039;&gt;=0A    &lt;=
+title&gt;Registration Received&lt;/title&gt;=0A&lt;/head&gt;=0A=0A&lt;body style=3D&#039;margin:0;=
+ padding:0; background-color:#ffffff;=0A             font-family:Arial, Hel=
+vetica, sans-serif; color:#000000;&#039;&gt;=0A=0A&lt;table width=3D&#039;100%&#039; cellpadding=
+=3D&#039;0&#039; cellspacing=3D&#039;0&#039;&gt;=0A&lt;tr&gt;=0A&lt;td align=3D&#039;center&#039; style=3D&#039;padding:40=
+px 20px;&#039;&gt;=0A=0A    &lt;img src=3D&#039;https://parentwithpurpose.in/public/front/i=
+mages/logo_1.png&#039;=0A         alt=3D&#039;Parent with Purpose Logo&#039;=0A         st=
+yle=3D&#039;max-width:150px; margin-bottom:30px; display:block;&#039;&gt;=0A=0A    &lt;tabl=
+e width=3D&#039;600&#039; cellpadding=3D&#039;0&#039; cellspacing=3D&#039;0&#039; style=3D&#039;max-width:600p=
+x;&#039;&gt;=0A=0A        &lt;tr&gt;=0A            &lt;td style=3D&#039;font-size:18px; font-weig=
+ht:bold; padding-bottom:15px;&#039;&gt;=0A                Dear Dnyaneshwar Vishnu P=
+awar,=0A            &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A            &lt;=
+td style=3D&#039;font-size:15px; line-height:1.6; padding-bottom:20px;&#039;&gt;=0A     =
+           Welcome to &lt;strong&gt;Parent with Purpose&lt;/strong&gt;!&lt;br&gt;&lt;br&gt;=0A     =
+           Your account has been created successfully and is currently=0A  =
+              &lt;strong&gt;awaiting admin approval&lt;/strong&gt;.=0A            &lt;/td&gt;=
+=0A        &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A            &lt;td style=3D&#039;font-size:15p=
+x; line-height:1.6; padding-bottom:20px;&#039;&gt;=0A                &lt;strong&gt;Your R=
+egistered Details:&lt;/strong&gt;&lt;br&gt;=0A                Email: dpawar8530@gmail.c=
+om&lt;br&gt;=0A                Password: Admin@123&lt;br&gt;=0A                Mobile: =
+09604636179=0A            &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A       =
+     &lt;td style=3D&#039;font-size:15px; line-height:1.6; padding-bottom:20px;&#039;&gt;=
+=0A                &lt;strong&gt;Author Login:&lt;/strong&gt;&lt;br&gt;=0A                &lt;a =
+href=3D&#039;https://parentwithpurpose.in/author-login&#039;=0A                  styl=
+e=3D&#039;color:#1a73e8; text-decoration:none; font-weight:bold;&#039;&gt;=0A           =
+         https://parentwithpurpose.in/author-login=0A                &lt;/a&gt;=
+=0A            &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A            &lt;td st=
+yle=3D&#039;font-size:15px; padding-top:15px;&#039;&gt;=0A                Warm regards,&lt;=
+br&gt;=0A                &lt;strong&gt;Parent with Purpose Team&lt;/strong&gt;=0A         =
+   &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A    &lt;/table&gt;=0A=0A    &lt;div style=3D&#039;font-size=
+:12px; color:#666; margin-top:40px; text-align:center;&#039;&gt;=0A        This is =
+an automated email. Please do not reply.&lt;br&gt;=0A        =C2=A9 2026 Parent w=
+ith Purpose. All rights reserved.=0A    &lt;/div&gt;=0A=0A&lt;/td&gt;=0A&lt;/tr&gt;=0A&lt;/table=
+&gt;=0A=0A&lt;/body&gt;=0A&lt;/html&gt;
+
+--B_ALT_69cb8048949c18.87791234--</pre>
+ERROR - 2026-03-31 13:44:46 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Peer certificate CN=`ipv6.srv1213522.hstgr.cloud' did not match expected CN=`mail.parentwithpurpose.in' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1900
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Pe...', '/home/parent/pu...', 1900)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1900): fsockopen('ssl://mail.pare...', 465, NULL, NULL, 5)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/Login.php(236): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/app/Controllers/Login.php(127): App\Controllers\Login->sendRegisterEmail(Array)
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Login->registerSave()
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2026-03-31 13:44:46 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-03-31 13:44:46 --> 
+ERROR - 2026-03-31 13:44:46 --> Register email failed: Unable to send email using SMTP. Your server might not be configured to send mail using this method.<br><pre>Date: Tue, 31 Mar 2026 13:44:46 +0530
+From: &quot;Parent with Purpose&quot; &lt;hello@parentwithpurpose.in&gt;
+Return-Path: &lt;hello@parentwithpurpose.in&gt;
+To: dpawar8530@gmail.com
+Subject: =?UTF-8?Q?Registration=20Received=20=E2=80=93=20Awaiting=20Admin=20Appro?= =?UTF-8?Q?val?=
+Reply-To: &lt;hello@parentwithpurpose.in&gt;
+User-Agent: CodeIgniter
+X-Sender: hello@parentwithpurpose.in
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;69cb8276a621d1.89028681@parentwithpurpose.in&gt;
+Mime-Version: 1.0
+
+
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_69cb8276a62300.15871099&quot;
+
+This is a multi-part message in MIME format.
+Your email application may not support this format.
+
+--B_ALT_69cb8276a62300.15871099
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Dear Dnyaneshwar Vishnu Pawar,
+
+
+
+
+
+ Welcome to Parent with Purpose!
+ Your account has been created successfully and is currently
+ awaiting admin approval.
+
+
+
+
+
+ Your Registered Details:
+ Email: dpawar8530@gmail.com
+ Password: Admin@123
+ Mobile: 9604636179
+
+
+
+
+
+ Author Login:
+
+ https://parentwithpurpose.in/author-login
+
+
+
+
+
+
+ Warm regards,
+ Parent with Purpose Team
+
+
+
+
+
+
+ This is an automated email. Please do not reply.
+ Â© 2026 Parent with Purpose. All rights reserved.
+
+
+--B_ALT_69cb8276a62300.15871099
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+=0A&lt;!DOCTYPE html&gt;=0A&lt;html&gt;=0A&lt;head&gt;=0A    &lt;meta charset=3D&#039;UTF-8&#039;&gt;=0A    &lt;=
+title&gt;Registration Received&lt;/title&gt;=0A&lt;/head&gt;=0A=0A&lt;body style=3D&#039;margin:0;=
+ padding:0; background-color:#ffffff;=0A             font-family:Arial, Hel=
+vetica, sans-serif; color:#000000;&#039;&gt;=0A=0A&lt;table width=3D&#039;100%&#039; cellpadding=
+=3D&#039;0&#039; cellspacing=3D&#039;0&#039;&gt;=0A&lt;tr&gt;=0A&lt;td align=3D&#039;center&#039; style=3D&#039;padding:40=
+px 20px;&#039;&gt;=0A=0A    &lt;img src=3D&#039;https://parentwithpurpose.in/public/front/i=
+mages/logo_1.png&#039;=0A         alt=3D&#039;Parent with Purpose Logo&#039;=0A         st=
+yle=3D&#039;max-width:150px; margin-bottom:30px; display:block;&#039;&gt;=0A=0A    &lt;tabl=
+e width=3D&#039;600&#039; cellpadding=3D&#039;0&#039; cellspacing=3D&#039;0&#039; style=3D&#039;max-width:600p=
+x;&#039;&gt;=0A=0A        &lt;tr&gt;=0A            &lt;td style=3D&#039;font-size:18px; font-weig=
+ht:bold; padding-bottom:15px;&#039;&gt;=0A                Dear Dnyaneshwar Vishnu P=
+awar,=0A            &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A            &lt;=
+td style=3D&#039;font-size:15px; line-height:1.6; padding-bottom:20px;&#039;&gt;=0A     =
+           Welcome to &lt;strong&gt;Parent with Purpose&lt;/strong&gt;!&lt;br&gt;&lt;br&gt;=0A     =
+           Your account has been created successfully and is currently=0A  =
+              &lt;strong&gt;awaiting admin approval&lt;/strong&gt;.=0A            &lt;/td&gt;=
+=0A        &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A            &lt;td style=3D&#039;font-size:15p=
+x; line-height:1.6; padding-bottom:20px;&#039;&gt;=0A                &lt;strong&gt;Your R=
+egistered Details:&lt;/strong&gt;&lt;br&gt;=0A                Email: dpawar8530@gmail.c=
+om&lt;br&gt;=0A                Password: Admin@123&lt;br&gt;=0A                Mobile: =
+9604636179=0A            &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A        =
+    &lt;td style=3D&#039;font-size:15px; line-height:1.6; padding-bottom:20px;&#039;&gt;=0A=
+                &lt;strong&gt;Author Login:&lt;/strong&gt;&lt;br&gt;=0A                &lt;a hre=
+f=3D&#039;https://parentwithpurpose.in/author-login&#039;=0A                  style=
+=3D&#039;color:#1a73e8; text-decoration:none; font-weight:bold;&#039;&gt;=0A            =
+        https://parentwithpurpose.in/author-login=0A                &lt;/a&gt;=0A=
+            &lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A        &lt;tr&gt;=0A            &lt;td style=
+=3D&#039;font-size:15px; padding-top:15px;&#039;&gt;=0A                Warm regards,&lt;br&gt;=
+=0A                &lt;strong&gt;Parent with Purpose Team&lt;/strong&gt;=0A            =
+&lt;/td&gt;=0A        &lt;/tr&gt;=0A=0A    &lt;/table&gt;=0A=0A    &lt;div style=3D&#039;font-size:12=
+px; color:#666; margin-top:40px; text-align:center;&#039;&gt;=0A        This is an =
+automated email. Please do not reply.&lt;br&gt;=0A        =C2=A9 2026 Parent with=
+ Purpose. All rights reserved.=0A    &lt;/div&gt;=0A=0A&lt;/td&gt;=0A&lt;/tr&gt;=0A&lt;/table&gt;=
+=0A=0A&lt;/body&gt;=0A&lt;/html&gt;
+
+--B_ALT_69cb8276a62300.15871099--</pre>
+ERROR - 2026-03-31 14:08:01 --> Email: sendWithSmtp throwed ErrorException: stream_socket_enable_crypto(): Peer certificate CN=`ipv6.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1920
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'stream_socket_e...', '/home/parent/pu...', 1920)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1920): stream_socket_enable_crypto(Resource id #161, true, 121)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/Login.php(235): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/app/Controllers/Login.php(127): App\Controllers\Login->sendRegisterEmail(Array)
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Login->registerSave()
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2026-03-31 14:08:01 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-03-31 14:08:01 --> 220-srv1213522.hstgr.cloud ESMTP Exim 4.99.1 #2 Tue, 31 Mar 2026 08:38:01 +0000 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+hello: 250-srv1213522.hstgr.cloud Hello parentwithpurpose.in [2a02:4780:12:60c0::1]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250-STARTTLS
+250 HELP
+
+starttls: 220 TLS go ahead
+
+ERROR - 2026-03-31 14:08:01 --> Language.invalidMessageFormat: $message: "The following SMTP error was encountered: {0}", $args: " G€ºk÷öÉ‹ÿô(d³nŒ¤221 srv1213522.hstgr.cloud closing connection
+" (urlencoded: "%17%03%03%00%13G%80%BAk%9D%F7%F6%C9%8B%FF%F4%28d%B3n%8C%0F%A4%1B221%20srv1213522.hstgr.cloud%20closing%20connection%0D%0A"), MessageFormatter Error: "Invalid UTF-8 data in string argument: '': U_INVALID_CHAR_FOUND" (10)
+ERROR - 2026-03-31 14:10:45 --> Email: sendWithSmtp throwed ErrorException: stream_socket_enable_crypto(): Peer certificate CN=`ipv6.srv1213522.hstgr.cloud' did not match expected CN=`smtp.gmail.com' in /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1920
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'stream_socket_e...', '/home/parent/pu...', 1920)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1920): stream_socket_enable_crypto(Resource id #161, true, 121)
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1813): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1698): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/parent/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1592): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/parent/public_html/app/Controllers/Login.php(235): CodeIgniter\Email\Email->send()
+#6 /home/parent/public_html/app/Controllers/Login.php(127): App\Controllers\Login->sendRegisterEmail(Array)
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Login->registerSave()
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2026-03-31 14:10:45 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2026-03-31 14:10:45 --> 220-srv1213522.hstgr.cloud ESMTP Exim 4.99.1 #2 Tue, 31 Mar 2026 08:40:45 +0000 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+hello: 250-srv1213522.hstgr.cloud Hello parentwithpurpose.in [2a02:4780:12:60c0::1]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250-STARTTLS
+250 HELP
+
+starttls: 220 TLS go ahead
+
+ERROR - 2026-03-31 14:10:46 --> Language.invalidMessageFormat: $message: "The following SMTP error was encountered: {0}", $args: " î‰ŽÆÕpEJzêŸ^À»˜Å	221 srv1213522.hstgr.cloud closing connection
+" (urlencoded: "%17%03%03%00%13%EE%05%89%8E%C6%D5pEJz%EA%9F%5E%07%C0%BB%98%C5%09221%20srv1213522.hstgr.cloud%20closing%20connection%0D%0A"), MessageFormatter Error: "Invalid UTF-8 data in string argument: '': U_INVALID_CHAR_FOUND" (10)

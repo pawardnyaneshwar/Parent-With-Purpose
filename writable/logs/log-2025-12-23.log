@@ -1,0 +1,114 @@
+CRITICAL - 2025-12-23 06:26:21 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "${post.thumb}"
+[Method: GET, Route: $%7Bpost.thumb%7D]
+in SYSTEMPATH/Router/Router.php on line 741.
+ 1 SYSTEMPATH/Router/Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('${post.thumb}')
+ 2 SYSTEMPATH/CodeIgniter.php(832): CodeIgniter\Router\Router->handle('${post.thumb}')
+ 3 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-23 09:01:44 --> Error: Class "App\Controllers\AuthorLogin\S3Uploader" not found
+[Method: POST, Route: author-login/update-blog]
+in APPPATH/Controllers/AuthorLogin/Blog.php on line 383.
+ 1 APPPATH/Controllers/AuthorLogin/Blog.php(339): App\Controllers\AuthorLogin\Blog->handleMedia('video', '1766480379_636f1b784533cb39e159.mp4')
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\AuthorLogin\Blog->updateBlog()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthorLogin\Blog))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-23 09:37:19 --> ErrorException: Undefined variable $tableid
+[Method: POST, Route: admin/system/create-author]
+in APPPATH/Controllers/Admin/System.php on line 218.
+ 1 APPPATH/Controllers/Admin/System.php(218): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $tableid', '/home/parent/public_html/app/Controllers/Admin/System.php', 218)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\System->createAuthor()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\System))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-23 10:30:46 --> ErrorException: Undefined variable $b
+[Method: GET, Route: parenting-stage/pregnancy]
+in APPPATH/Views/frontend/blogs/category.php on line 183.
+ 1 APPPATH/Views/frontend/blogs/category.php(183): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $b', '/home/parent/public_html/app/Views/frontend/blogs/category.php', 183)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/category.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/category', [], true)
+ 5 APPPATH/Controllers/Blogs.php(139): view('frontend/blogs/category', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('parenting-stage', 'pregnancy')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-23 10:32:23 --> ErrorException: Undefined variable $b
+[Method: GET, Route: parenting-stage/pregnancy]
+in APPPATH/Views/frontend/blogs/category.php on line 264.
+ 1 APPPATH/Views/frontend/blogs/category.php(264): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $b', '/home/parent/public_html/app/Views/frontend/blogs/category.php', 264)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/category.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/category', [], true)
+ 5 APPPATH/Controllers/Blogs.php(139): view('frontend/blogs/category', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('parenting-stage', 'pregnancy')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-23 10:32:25 --> ErrorException: Undefined variable $b
+[Method: GET, Route: parenting-stage/pregnancy]
+in APPPATH/Views/frontend/blogs/category.php on line 264.
+ 1 APPPATH/Views/frontend/blogs/category.php(264): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $b', '/home/parent/public_html/app/Views/frontend/blogs/category.php', 264)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/category.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/category', [], true)
+ 5 APPPATH/Controllers/Blogs.php(139): view('frontend/blogs/category', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('parenting-stage', 'pregnancy')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-23 10:32:26 --> ErrorException: Undefined variable $b
+[Method: GET, Route: parenting-stage/pregnancy]
+in APPPATH/Views/frontend/blogs/category.php on line 264.
+ 1 APPPATH/Views/frontend/blogs/category.php(264): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $b', '/home/parent/public_html/app/Views/frontend/blogs/category.php', 264)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/category.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/category', [], true)
+ 5 APPPATH/Controllers/Blogs.php(139): view('frontend/blogs/category', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('parenting-stage', 'pregnancy')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-23 10:32:26 --> ErrorException: Undefined variable $b
+[Method: GET, Route: parenting-stage/pregnancy]
+in APPPATH/Views/frontend/blogs/category.php on line 264.
+ 1 APPPATH/Views/frontend/blogs/category.php(264): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $b', '/home/parent/public_html/app/Views/frontend/blogs/category.php', 264)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/category.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/category', [], true)
+ 5 APPPATH/Controllers/Blogs.php(139): view('frontend/blogs/category', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('parenting-stage', 'pregnancy')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-23 10:32:27 --> ErrorException: Undefined variable $b
+[Method: GET, Route: parenting-stage/pregnancy]
+in APPPATH/Views/frontend/blogs/category.php on line 264.
+ 1 APPPATH/Views/frontend/blogs/category.php(264): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $b', '/home/parent/public_html/app/Views/frontend/blogs/category.php', 264)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/category.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/category', [], true)
+ 5 APPPATH/Controllers/Blogs.php(139): view('frontend/blogs/category', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('parenting-stage', 'pregnancy')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

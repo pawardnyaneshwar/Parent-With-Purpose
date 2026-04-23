@@ -1,0 +1,613 @@
+CRITICAL - 2026-03-12 10:56:10 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "home'"
+[Method: GET, Route: home%27]
+in SYSTEMPATH/Router/Router.php on line 741.
+ 1 SYSTEMPATH/Router/Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('home\'')
+ 2 SYSTEMPATH/CodeIgniter.php(832): CodeIgniter\Router\Router->handle('home\'')
+ 3 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-12 16:53:54 --> ErrorException: Undefined property: stdClass::$default_blog_image
+[Method: GET, Route: child-by-age/test1/test22]
+in APPPATH/Views/frontend/blogs/subcategory.php on line 374.
+ 1 APPPATH/Views/frontend/blogs/subcategory.php(374): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$default_blog_image', '/home/parent/public_html/app/Views/frontend/blogs/subcategory.php', 374)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/subcategory.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/subcategory', [], true)
+ 5 APPPATH/Controllers/Blogs.php(752): view('frontend/blogs/subcategory', [...])
+ 6 APPPATH/Controllers/Blogs.php(780): App\Controllers\Blogs->renderLevel('child-by-age', 'test1', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->unlimited('child-by-age', 'test1', 'test22')
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-12 16:53:56 --> ErrorException: Undefined property: stdClass::$default_blog_image
+[Method: GET, Route: child-by-age/test1/test22]
+in APPPATH/Views/frontend/blogs/subcategory.php on line 374.
+ 1 APPPATH/Views/frontend/blogs/subcategory.php(374): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$default_blog_image', '/home/parent/public_html/app/Views/frontend/blogs/subcategory.php', 374)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/subcategory.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/subcategory', [], true)
+ 5 APPPATH/Controllers/Blogs.php(752): view('frontend/blogs/subcategory', [...])
+ 6 APPPATH/Controllers/Blogs.php(780): App\Controllers\Blogs->renderLevel('child-by-age', 'test1', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->unlimited('child-by-age', 'test1', 'test22')
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-12 16:53:57 --> ErrorException: Undefined property: stdClass::$default_blog_image
+[Method: GET, Route: child-by-age/test1/test22]
+in APPPATH/Views/frontend/blogs/subcategory.php on line 374.
+ 1 APPPATH/Views/frontend/blogs/subcategory.php(374): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$default_blog_image', '/home/parent/public_html/app/Views/frontend/blogs/subcategory.php', 374)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/subcategory.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/subcategory', [], true)
+ 5 APPPATH/Controllers/Blogs.php(752): view('frontend/blogs/subcategory', [...])
+ 6 APPPATH/Controllers/Blogs.php(780): App\Controllers\Blogs->renderLevel('child-by-age', 'test1', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->unlimited('child-by-age', 'test1', 'test22')
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-12 16:53:57 --> ErrorException: Undefined property: stdClass::$default_blog_image
+[Method: GET, Route: child-by-age/test1/test22]
+in APPPATH/Views/frontend/blogs/subcategory.php on line 374.
+ 1 APPPATH/Views/frontend/blogs/subcategory.php(374): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$default_blog_image', '/home/parent/public_html/app/Views/frontend/blogs/subcategory.php', 374)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/subcategory.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/subcategory', [], true)
+ 5 APPPATH/Controllers/Blogs.php(752): view('frontend/blogs/subcategory', [...])
+ 6 APPPATH/Controllers/Blogs.php(780): App\Controllers\Blogs->renderLevel('child-by-age', 'test1', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->unlimited('child-by-age', 'test1', 'test22')
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-12 16:53:58 --> ErrorException: Undefined property: stdClass::$default_blog_image
+[Method: GET, Route: child-by-age/test1/test22]
+in APPPATH/Views/frontend/blogs/subcategory.php on line 374.
+ 1 APPPATH/Views/frontend/blogs/subcategory.php(374): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$default_blog_image', '/home/parent/public_html/app/Views/frontend/blogs/subcategory.php', 374)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/subcategory.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/subcategory', [], true)
+ 5 APPPATH/Controllers/Blogs.php(752): view('frontend/blogs/subcategory', [...])
+ 6 APPPATH/Controllers/Blogs.php(780): App\Controllers\Blogs->renderLevel('child-by-age', 'test1', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->unlimited('child-by-age', 'test1', 'test22')
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-12 16:54:06 --> ErrorException: Undefined property: stdClass::$default_blog_image
+[Method: GET, Route: child-by-age/test1/test22]
+in APPPATH/Views/frontend/blogs/subcategory.php on line 374.
+ 1 APPPATH/Views/frontend/blogs/subcategory.php(374): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$default_blog_image', '/home/parent/public_html/app/Views/frontend/blogs/subcategory.php', 374)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/frontend/blogs/subcategory.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/subcategory', [], true)
+ 5 APPPATH/Controllers/Blogs.php(752): view('frontend/blogs/subcategory', [...])
+ 6 APPPATH/Controllers/Blogs.php(780): App\Controllers\Blogs->renderLevel('child-by-age', 'test1', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->unlimited('child-by-age', 'test1', 'test22')
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-12 17:10:00 --> Error: Call to undefined function print_()
+[Method: GET, Route: child-by-age/test1]
+in APPPATH/Views/frontend/blogs/category.php on line 521.
+ 1 SYSTEMPATH/View/View.php(224): include()
+ 2 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('frontend/blogs/category', [], true)
+ 4 APPPATH/Controllers/Blogs.php(156): view('frontend/blogs/category', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('child-by-age', 'test1')
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-12 17:14:36 --> mysqli_sql_exception: Unknown column 'c.default_blog_image' in 'SELECT' in /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('SELECT `b`.*, `...', 0)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `...')
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `...')
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `...', Array, false)
+#4 /home/parent/public_html/app/Controllers/Blogs.php(109): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Blogs->category('child-by-age', 'test1')
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-12 17:14:36 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'c.default_blog_image' in 'SELECT'
+[Method: GET, Route: child-by-age/test1]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = :b.status:
+AND `b`.`approval_status` = :b.approval_status:
+AND   (
+`b`.`category_id` = :b.category_id:
+OR `bc`.`category_id` = :bc.category_id:
+OR `b`.`subcategory_id` IN :b.subcategory_id:
+OR `bs`.`subcategory_id` IN :bs.subcategory_id:
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC', [...], false)
+ 2 APPPATH/Controllers/Blogs.php(109): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('child-by-age', 'test1')
+ 4 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-12 17:14:36 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'c.default_blog_image' in 'SELECT'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = 1
+AND `b`.`approval_status` = 1
+AND   (
+`b`.`category_id` = \'45\'
+OR `bc`.`category_id` = \'45\'
+OR `b`.`subcategory_id` IN (\'16593\',\'16594\')
+OR `bs`.`subcategory_id` IN (\'16593\',\'16594\')
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC')
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = 1
+AND `b`.`approval_status` = 1
+AND   (
+`b`.`category_id` = \'45\'
+OR `bc`.`category_id` = \'45\'
+OR `b`.`subcategory_id` IN (\'16593\',\'16594\')
+OR `bs`.`subcategory_id` IN (\'16593\',\'16594\')
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = :b.status:
+AND `b`.`approval_status` = :b.approval_status:
+AND   (
+`b`.`category_id` = :b.category_id:
+OR `bc`.`category_id` = :bc.category_id:
+OR `b`.`subcategory_id` IN :b.subcategory_id:
+OR `bs`.`subcategory_id` IN :bs.subcategory_id:
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC', [...], false)
+ 4 APPPATH/Controllers/Blogs.php(109): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('child-by-age', 'test1')
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-12 17:14:36 --> [Caused by] mysqli_sql_exception: Unknown column 'c.default_blog_image' in 'SELECT'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = 1
+AND `b`.`approval_status` = 1
+AND   (
+`b`.`category_id` = \'45\'
+OR `bc`.`category_id` = \'45\'
+OR `b`.`subcategory_id` IN (\'16593\',\'16594\')
+OR `bs`.`subcategory_id` IN (\'16593\',\'16594\')
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = 1
+AND `b`.`approval_status` = 1
+AND   (
+`b`.`category_id` = \'45\'
+OR `bc`.`category_id` = \'45\'
+OR `b`.`subcategory_id` IN (\'16593\',\'16594\')
+OR `bs`.`subcategory_id` IN (\'16593\',\'16594\')
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = 1
+AND `b`.`approval_status` = 1
+AND   (
+`b`.`category_id` = \'45\'
+OR `bc`.`category_id` = \'45\'
+OR `b`.`subcategory_id` IN (\'16593\',\'16594\')
+OR `bs`.`subcategory_id` IN (\'16593\',\'16594\')
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = :b.status:
+AND `b`.`approval_status` = :b.approval_status:
+AND   (
+`b`.`category_id` = :b.category_id:
+OR `bc`.`category_id` = :bc.category_id:
+OR `b`.`subcategory_id` IN :b.subcategory_id:
+OR `bs`.`subcategory_id` IN :bs.subcategory_id:
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC', [...], false)
+ 5 APPPATH/Controllers/Blogs.php(109): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('child-by-age', 'test1')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-12 17:14:39 --> mysqli_sql_exception: Unknown column 'c.default_blog_image' in 'SELECT' in /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('SELECT `b`.*, `...', 0)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `...')
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `...')
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `...', Array, false)
+#4 /home/parent/public_html/app/Controllers/Blogs.php(109): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Blogs->category('child-by-age', 'test1')
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-12 17:14:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'c.default_blog_image' in 'SELECT'
+[Method: GET, Route: child-by-age/test1]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = :b.status:
+AND `b`.`approval_status` = :b.approval_status:
+AND   (
+`b`.`category_id` = :b.category_id:
+OR `bc`.`category_id` = :bc.category_id:
+OR `b`.`subcategory_id` IN :b.subcategory_id:
+OR `bs`.`subcategory_id` IN :bs.subcategory_id:
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC', [...], false)
+ 2 APPPATH/Controllers/Blogs.php(109): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('child-by-age', 'test1')
+ 4 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-12 17:14:39 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'c.default_blog_image' in 'SELECT'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = 1
+AND `b`.`approval_status` = 1
+AND   (
+`b`.`category_id` = \'45\'
+OR `bc`.`category_id` = \'45\'
+OR `b`.`subcategory_id` IN (\'16593\',\'16594\')
+OR `bs`.`subcategory_id` IN (\'16593\',\'16594\')
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC')
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = 1
+AND `b`.`approval_status` = 1
+AND   (
+`b`.`category_id` = \'45\'
+OR `bc`.`category_id` = \'45\'
+OR `b`.`subcategory_id` IN (\'16593\',\'16594\')
+OR `bs`.`subcategory_id` IN (\'16593\',\'16594\')
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = :b.status:
+AND `b`.`approval_status` = :b.approval_status:
+AND   (
+`b`.`category_id` = :b.category_id:
+OR `bc`.`category_id` = :bc.category_id:
+OR `b`.`subcategory_id` IN :b.subcategory_id:
+OR `bs`.`subcategory_id` IN :bs.subcategory_id:
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC', [...], false)
+ 4 APPPATH/Controllers/Blogs.php(109): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('child-by-age', 'test1')
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-12 17:14:39 --> [Caused by] mysqli_sql_exception: Unknown column 'c.default_blog_image' in 'SELECT'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = 1
+AND `b`.`approval_status` = 1
+AND   (
+`b`.`category_id` = \'45\'
+OR `bc`.`category_id` = \'45\'
+OR `b`.`subcategory_id` IN (\'16593\',\'16594\')
+OR `bs`.`subcategory_id` IN (\'16593\',\'16594\')
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = 1
+AND `b`.`approval_status` = 1
+AND   (
+`b`.`category_id` = \'45\'
+OR `bc`.`category_id` = \'45\'
+OR `b`.`subcategory_id` IN (\'16593\',\'16594\')
+OR `bs`.`subcategory_id` IN (\'16593\',\'16594\')
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC')
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = 1
+AND `b`.`approval_status` = 1
+AND   (
+`b`.`category_id` = \'45\'
+OR `bc`.`category_id` = \'45\'
+OR `b`.`subcategory_id` IN (\'16593\',\'16594\')
+OR `bs`.`subcategory_id` IN (\'16593\',\'16594\')
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `a`.`name` AS `author_name`, `a`.`profile_image` AS `author_image`, `ad`.`username` AS `admin_name`, `ad`.`profile_image` AS `admin_image`, `sc`.`name` AS `sub_category_name`, `sc`.`slug` AS `sub_category_slug`, `c`.`default_blog_image`
+FROM `pp_blogs` `b`
+LEFT JOIN `pp_authors` `a` ON `a`.`id` = `b`.`author_id` AND `b`.`author_type` = "author"
+LEFT JOIN `pp_admin` `ad` ON `ad`.`id` = `b`.`author_id` AND `b`.`author_type` = "admin"
+LEFT JOIN (SELECT blog_id, MIN(category_id) as category_id 
+                FROM pp_blog_categories 
+                GROUP BY blog_id) bc ON `bc`.`blog_id` = `b`.`id`
+LEFT JOIN (SELECT bc.blog_id, c.default_blog_image
+            FROM pp_blog_categories bc
+            JOIN pp_categories c ON c.id = bc.category_id
+            WHERE c.default_blog_image IS NOT NULL
+            AND c.default_blog_image != ""
+            GROUP BY bc.blog_id
+           ) catimg ON `catimg`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_blog_subcategories` `bs` ON `bs`.`blog_id` = `b`.`id`
+LEFT JOIN `pp_subcategories` `sc` ON `sc`.`id` = `bs`.`subcategory_id`
+WHERE `b`.`status` = :b.status:
+AND `b`.`approval_status` = :b.approval_status:
+AND   (
+`b`.`category_id` = :b.category_id:
+OR `bc`.`category_id` = :bc.category_id:
+OR `b`.`subcategory_id` IN :b.subcategory_id:
+OR `bs`.`subcategory_id` IN :bs.subcategory_id:
+ )
+GROUP BY `b`.`id`
+ORDER BY `b`.`id` DESC', [...], false)
+ 5 APPPATH/Controllers/Blogs.php(109): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->category('child-by-age', 'test1')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

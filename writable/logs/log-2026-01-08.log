@@ -1,0 +1,68 @@
+ERROR - 2026-01-08 09:11:42 --> mysqli_sql_exception: Duplicate entry 'test1' for key 'slug' in /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `pp...', 0)
+#1 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pp...')
+#2 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pp...')
+#3 /home/parent/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pp...', Array, false)
+#4 /home/parent/public_html/app/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 /home/parent/public_html/app/Controllers/Admin/Blog.php(270): App\Models\CommonModel->insertData('pp_blogs', Array)
+#6 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(933): App\Controllers\Admin\Blog->saveBlog()
+#7 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+#8 /home/parent/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 /home/parent/public_html/vendor/codeigniter4/framework/system/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 /home/parent/public_html/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-01-08 09:11:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'test1' for key 'slug'
+[Method: POST, Route: admin/save-blog]
+in SYSTEMPATH/Database/BaseConnection.php on line 692.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pp_blogs` (`author_id`, `author_type`, `category_id`, `title`, `slug`, `content_type`, `media_url`, `reading_time`, `short_description`, `description`, `status`, `is_popular_read`, `is_books_recco`, `is_meal_plan`, `is_popular_podcast`, `approval_status`, `spotify_thumbnail`) VALUES (:author_id:, :author_type:, :category_id:, :title:, :slug:, :content_type:, :media_url:, :reading_time:, :short_description:, :description:, :status:, :is_popular_read:, :is_books_recco:, :is_meal_plan:, :is_popular_podcast:, :approval_status:, :spotify_thumbnail:)', [...], false)
+ 2 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH/Controllers/Admin/Blog.php(270): App\Models\CommonModel->insertData('pp_blogs', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blog->saveBlog()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-08 09:11:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'test1' for key 'slug'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pp_blogs` (`author_id`, `author_type`, `category_id`, `title`, `slug`, `content_type`, `media_url`, `reading_time`, `short_description`, `description`, `status`, `is_popular_read`, `is_books_recco`, `is_meal_plan`, `is_popular_podcast`, `approval_status`, `spotify_thumbnail`) VALUES (\'1\', \'admin\', \'19\', \'test1\', \'test1\', \'image\', \'1767863500_6c32b6f965a5c12bd3f2.jpeg\', \'1 min\', \'test\', \'<p>test</p>\\r\\n\', \'1\', 0, 0, 0, 0, 1, NULL)')
+ 2 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pp_blogs` (`author_id`, `author_type`, `category_id`, `title`, `slug`, `content_type`, `media_url`, `reading_time`, `short_description`, `description`, `status`, `is_popular_read`, `is_books_recco`, `is_meal_plan`, `is_popular_podcast`, `approval_status`, `spotify_thumbnail`) VALUES (\'1\', \'admin\', \'19\', \'test1\', \'test1\', \'image\', \'1767863500_6c32b6f965a5c12bd3f2.jpeg\', \'1 min\', \'test\', \'<p>test</p>\\r\\n\', \'1\', 0, 0, 0, 0, 1, NULL)')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pp_blogs` (`author_id`, `author_type`, `category_id`, `title`, `slug`, `content_type`, `media_url`, `reading_time`, `short_description`, `description`, `status`, `is_popular_read`, `is_books_recco`, `is_meal_plan`, `is_popular_podcast`, `approval_status`, `spotify_thumbnail`) VALUES (:author_id:, :author_type:, :category_id:, :title:, :slug:, :content_type:, :media_url:, :reading_time:, :short_description:, :description:, :status:, :is_popular_read:, :is_books_recco:, :is_meal_plan:, :is_popular_podcast:, :approval_status:, :spotify_thumbnail:)', [...], false)
+ 4 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH/Controllers/Admin/Blog.php(270): App\Models\CommonModel->insertData('pp_blogs', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blog->saveBlog()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-08 09:11:42 --> [Caused by] mysqli_sql_exception: Duplicate entry 'test1' for key 'slug'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `pp_blogs` (`author_id`, `author_type`, `category_id`, `title`, `slug`, `content_type`, `media_url`, `reading_time`, `short_description`, `description`, `status`, `is_popular_read`, `is_books_recco`, `is_meal_plan`, `is_popular_podcast`, `approval_status`, `spotify_thumbnail`) VALUES (\'1\', \'admin\', \'19\', \'test1\', \'test1\', \'image\', \'1767863500_6c32b6f965a5c12bd3f2.jpeg\', \'1 min\', \'test\', \'<p>test</p>\\r\\n\', \'1\', 0, 0, 0, 0, 1, NULL)', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pp_blogs` (`author_id`, `author_type`, `category_id`, `title`, `slug`, `content_type`, `media_url`, `reading_time`, `short_description`, `description`, `status`, `is_popular_read`, `is_books_recco`, `is_meal_plan`, `is_popular_podcast`, `approval_status`, `spotify_thumbnail`) VALUES (\'1\', \'admin\', \'19\', \'test1\', \'test1\', \'image\', \'1767863500_6c32b6f965a5c12bd3f2.jpeg\', \'1 min\', \'test\', \'<p>test</p>\\r\\n\', \'1\', 0, 0, 0, 0, 1, NULL)')
+ 3 SYSTEMPATH/Database/BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pp_blogs` (`author_id`, `author_type`, `category_id`, `title`, `slug`, `content_type`, `media_url`, `reading_time`, `short_description`, `description`, `status`, `is_popular_read`, `is_books_recco`, `is_meal_plan`, `is_popular_podcast`, `approval_status`, `spotify_thumbnail`) VALUES (\'1\', \'admin\', \'19\', \'test1\', \'test1\', \'image\', \'1767863500_6c32b6f965a5c12bd3f2.jpeg\', \'1 min\', \'test\', \'<p>test</p>\\r\\n\', \'1\', 0, 0, 0, 0, 1, NULL)')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pp_blogs` (`author_id`, `author_type`, `category_id`, `title`, `slug`, `content_type`, `media_url`, `reading_time`, `short_description`, `description`, `status`, `is_popular_read`, `is_books_recco`, `is_meal_plan`, `is_popular_podcast`, `approval_status`, `spotify_thumbnail`) VALUES (:author_id:, :author_type:, :category_id:, :title:, :slug:, :content_type:, :media_url:, :reading_time:, :short_description:, :description:, :status:, :is_popular_read:, :is_books_recco:, :is_meal_plan:, :is_popular_podcast:, :approval_status:, :spotify_thumbnail:)', [...], false)
+ 5 APPPATH/Models/CommonModel.php(17): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH/Controllers/Admin/Blog.php(270): App\Models\CommonModel->insertData('pp_blogs', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blog->saveBlog()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-08 09:16:28 --> ErrorException: Undefined variable $subcategories
+[Method: GET, Route: admin/edit-blog/54]
+in APPPATH/Views/admin/blogs/edit-blog.php on line 69.
+ 1 APPPATH/Views/admin/blogs/edit-blog.php(69): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $subcategories', '/home/parent/public_html/app/Views/admin/blogs/edit-blog.php', 69)
+ 2 SYSTEMPATH/View/View.php(224): include('/home/parent/public_html/app/Views/admin/blogs/edit-blog.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('admin/blogs/edit-blog', [], true)
+ 5 APPPATH/Controllers/Admin/Blog.php(336): view('admin/blogs/edit-blog', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blog->editBlog('54')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

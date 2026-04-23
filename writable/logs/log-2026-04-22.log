@@ -1,0 +1,18 @@
+CRITICAL - 2026-04-22 09:26:01 --> ErrorException: Undefined variable $menus
+[Method: GET, Route: kids-names]
+in APPPATH/Views/frontend/include/navbar.php on line 449.
+ 1 APPPATH/Views/frontend/include/navbar.php(449): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/dnyaneshwar/Music/Parent-Purpose/app/Views/frontend/include/navbar.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 5 APPPATH/Views/frontend/names/index.php(2): CodeIgniter\View\View->include()
+ 6 SYSTEMPATH/View/View.php(224): include('/home/dnyaneshwar/Music/Parent-Purpose/app/Views/frontend/names/index.php')
+ 7 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 9 APPPATH/Controllers/Names.php(23): view()
+10 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Names->index()
+11 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()

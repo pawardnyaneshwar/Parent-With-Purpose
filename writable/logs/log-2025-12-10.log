@@ -1,0 +1,14 @@
+CRITICAL - 2025-12-10 06:14:56 --> ErrorException: Undefined variable $type
+[Method: GET, Route: blog/dvredfb1]
+in APPPATH/Views/frontend/blogs/content.php on line 423.
+ 1 APPPATH/Views/frontend/blogs/content.php(423): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/u367712418/domains/yellow-coyote-619625.hostingersite.com/public_html/app/Views/frontend/blogs/content.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Blogs.php(798): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Blogs->blogContent()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()

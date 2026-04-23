@@ -1,0 +1,12 @@
+CRITICAL - 2025-11-25 09:58:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/blogs/all-blogs.php"
+[Method: GET, Route: admin/blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render()
+ 3 APPPATH/Controllers/Admin/Blog.php(35): view()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blog->blogs()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
